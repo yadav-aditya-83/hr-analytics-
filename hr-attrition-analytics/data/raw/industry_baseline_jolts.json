@@ -1,0 +1,9 @@
+{
+    "source": "U.S. Bureau of Labor Statistics (BLS) / JOLTS Benchmark",
+    "annual_tech_turnover_baseline_pct": 13.5,
+    "corporate_baseline_min_pct": 12.0,
+    "corporate_baseline_max_pct": 15.0,
+    "high_risk_threshold_pct": 18.0,
+    "target_healthy_attrition_pct": 10.0,
+    "timestamp": "2026-Q1"
+}

@@ -1,0 +1,9 @@
+{
+    "total_headcount": 1470,
+    "active_employees": 1233,
+    "departed_employees": 237,
+    "attrition_rate_pct": 16.12,
+    "avg_tenure_years": 8.99,
+    "avg_monthly_income": 5932.1,
+    "industry_jolts_tech_baseline_pct": 13.5
+}

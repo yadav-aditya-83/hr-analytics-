@@ -1,0 +1,351 @@
+EmployeeID,Age,Department,MonthlyIncome,OverTime,JobSatisfaction,DistanceFromHome,Attrition
+5001,49,Research & Development,16209,Yes,2,26,No
+5002,47,Sales,12816,No,2,16,No
+5003,54,Research & Development,3086,No,1,25,No
+5004,57,Research & Development,6122,Yes,3,19,No
+5005,36,Research & Development,15021,No,3,16,No
+5006,53,Research & Development,14701,No,1,25,No
+5007,28,Sales,5970,Yes,4,10,No
+5008,32,Research & Development,9400,Yes,4,15,No
+5009,33,Research & Development,11082,No,1,27,No
+5010,45,Research & Development,12635,No,3,26,No
+5011,40,Research & Development,8632,Yes,2,4,No
+5012,39,Sales,5137,No,4,28,No
+5013,30,Sales,8467,Yes,2,4,No
+5014,54,Sales,8758,No,3,29,No
+5015,50,Research & Development,10406,Yes,4,13,No
+5016,37,Research & Development,15939,No,1,12,No
+5017,33,Research & Development,16953,No,2,15,No
+5018,24,Sales,6038,No,2,29,No
+5019,36,Research & Development,17691,No,2,23,No
+5020,40,Human Resources,5247,No,1,13,No
+5021,33,Human Resources,14226,No,1,6,No
+5022,22,Sales,11623,No,2,26,No
+5023,50,Research & Development,17058,No,1,14,No
+5024,44,Research & Development,10565,Yes,4,3,No
+5025,36,Sales,15804,No,3,8,No
+5026,45,Sales,5365,Yes,4,12,No
+5027,36,Sales,14360,No,1,14,No
+5028,38,Research & Development,9526,No,3,5,No
+5029,46,Sales,13825,Yes,2,2,No
+5030,26,Research & Development,11663,Yes,2,10,No
+5031,45,Research & Development,3646,No,3,3,No
+5032,24,Sales,14740,No,4,23,No
+5033,21,Research & Development,15289,No,2,10,No
+5034,35,Sales,14032,No,2,9,No
+5035,30,Research & Development,3392,Yes,2,17,Yes
+5036,58,Research & Development,6123,No,1,28,No
+5037,42,Research & Development,10538,No,4,6,No
+5038,54,Research & Development,2859,No,1,27,No
+5039,25,Research & Development,18107,No,3,9,No
+5040,56,Research & Development,16871,No,3,23,No
+5041,20,Sales,13718,Yes,1,3,Yes
+5042,52,Research & Development,18286,Yes,2,7,No
+5043,37,Sales,8835,No,1,12,No
+5044,22,Research & Development,14239,No,4,18,No
+5045,38,Sales,13096,No,2,10,No
+5046,29,Research & Development,2979,No,3,2,No
+5047,39,Research & Development,7392,No,4,17,No
+5048,30,Sales,7692,Yes,3,3,No
+5049,51,Research & Development,9597,No,4,1,No
+5050,59,Human Resources,3599,Yes,4,8,Yes
+5051,39,Research & Development,14454,Yes,4,13,No
+5052,51,Sales,16802,Yes,3,11,No
+5053,56,Research & Development,16149,No,1,8,No
+5054,41,Research & Development,14069,Yes,1,20,Yes
+5055,23,Research & Development,7244,No,2,1,No
+5056,32,Research & Development,12901,No,3,2,No
+5057,25,Research & Development,12051,Yes,2,18,No
+5058,48,Research & Development,7474,No,2,18,No
+5059,21,Research & Development,8614,No,4,9,No
+5060,44,Sales,13513,No,4,7,No
+5061,51,Sales,15017,Yes,1,9,Yes
+5062,45,Research & Development,11394,Yes,1,10,Yes
+5063,45,Research & Development,12792,No,2,26,No
+5064,57,Research & Development,7167,Yes,2,2,No
+5065,41,Sales,12652,Yes,2,5,No
+5066,29,Research & Development,7118,No,1,17,No
+5067,42,Sales,18000,Yes,2,2,No
+5068,23,Research & Development,10158,No,1,20,No
+5069,35,Research & Development,12059,No,3,10,No
+5070,52,Research & Development,10790,No,3,1,No
+5071,32,Research & Development,17308,No,2,12,No
+5072,32,Research & Development,3546,No,1,24,No
+5073,52,Sales,17456,No,3,15,No
+5074,33,Research & Development,7882,No,1,6,No
+5075,27,Research & Development,17507,Yes,1,14,Yes
+5076,45,Sales,4669,No,3,14,No
+5077,41,Research & Development,7919,No,2,15,No
+5078,20,Research & Development,3062,No,2,1,No
+5079,35,Sales,8960,No,3,25,No
+5080,48,Sales,8438,No,4,17,No
+5081,42,Research & Development,10711,Yes,1,11,Yes
+5082,24,Sales,12015,Yes,4,15,No
+5083,40,Research & Development,6041,Yes,2,20,No
+5084,55,Research & Development,5657,Yes,1,16,Yes
+5085,39,Research & Development,14432,No,3,21,No
+5086,27,Research & Development,9048,No,2,29,No
+5087,45,Sales,9336,No,2,27,No
+5088,44,Sales,9677,No,2,9,No
+5089,26,Research & Development,3814,No,3,29,No
+5090,41,Research & Development,10929,No,3,12,No
+5091,52,Sales,10876,No,4,2,No
+5092,24,Sales,10387,No,3,15,No
+5093,57,Research & Development,4285,Yes,4,28,No
+5094,31,Research & Development,12140,No,1,9,No
+5095,33,Sales,10529,No,1,28,No
+5096,26,Sales,9990,No,1,16,No
+5097,47,Research & Development,7077,No,2,17,No
+5098,35,Sales,17436,Yes,2,20,No
+5099,21,Research & Development,2861,Yes,2,27,Yes
+5100,50,Research & Development,8365,Yes,3,23,No
+5101,55,Research & Development,5641,No,3,4,No
+5102,33,Research & Development,15742,No,4,8,No
+5103,47,Sales,8530,Yes,2,7,No
+5104,51,Research & Development,7905,Yes,3,6,No
+5105,47,Research & Development,4109,No,1,5,No
+5106,31,Sales,13263,No,1,10,No
+5107,32,Research & Development,3860,No,3,3,No
+5108,41,Sales,3123,Yes,1,24,Yes
+5109,48,Sales,4065,No,1,20,No
+5110,49,Research & Development,4420,No,4,24,No
+5111,34,Research & Development,18648,No,1,17,No
+5112,59,Sales,11266,No,2,16,No
+5113,23,Research & Development,4501,No,3,11,No
+5114,52,Research & Development,2896,No,3,13,No
+5115,28,Sales,13400,Yes,2,18,No
+5116,57,Research & Development,6997,No,1,14,No
+5117,35,Research & Development,4011,No,4,2,No
+5118,45,Sales,12785,No,4,12,No
+5119,46,Sales,14941,Yes,2,22,No
+5120,30,Research & Development,5192,No,1,21,No
+5121,45,Research & Development,17122,No,2,29,No
+5122,33,Research & Development,4532,Yes,4,26,No
+5123,20,Sales,9488,No,1,10,No
+5124,30,Sales,12046,No,2,29,No
+5125,49,Research & Development,10139,Yes,2,7,No
+5126,43,Sales,18493,No,1,2,No
+5127,23,Research & Development,14427,No,4,25,No
+5128,41,Sales,6752,No,1,18,No
+5129,27,Research & Development,14431,No,4,17,No
+5130,35,Sales,7209,No,3,16,No
+5131,52,Sales,13168,No,4,2,No
+5132,52,Sales,7577,Yes,4,11,No
+5133,29,Sales,3775,No,3,19,No
+5134,21,Sales,2558,No,2,22,No
+5135,23,Sales,16592,No,2,7,No
+5136,42,Sales,6171,No,4,27,No
+5137,46,Sales,3842,No,3,22,No
+5138,52,Sales,7252,Yes,3,17,No
+5139,52,Research & Development,7432,No,1,15,No
+5140,39,Research & Development,3523,No,4,9,No
+5141,32,Research & Development,9465,No,3,12,No
+5142,30,Research & Development,11089,No,2,8,No
+5143,38,Sales,11660,Yes,3,28,No
+5144,51,Research & Development,2961,No,3,2,No
+5145,22,Research & Development,12889,No,3,17,No
+5146,32,Research & Development,3092,No,3,16,No
+5147,47,Research & Development,8196,Yes,2,23,No
+5148,41,Research & Development,3942,No,3,16,No
+5149,38,Sales,5306,No,4,3,No
+5150,50,Sales,17720,No,3,19,No
+5151,39,Research & Development,5825,No,2,16,No
+5152,43,Research & Development,9147,No,4,11,No
+5153,51,Sales,11493,Yes,3,26,No
+5154,28,Sales,10572,No,2,9,No
+5155,38,Research & Development,17653,No,4,14,No
+5156,42,Research & Development,13049,No,3,2,No
+5157,44,Research & Development,13949,Yes,3,13,No
+5158,52,Research & Development,13987,No,3,5,No
+5159,21,Research & Development,10089,No,4,20,No
+5160,22,Sales,11287,Yes,1,14,Yes
+5161,47,Sales,4547,Yes,3,1,No
+5162,56,Research & Development,10718,No,2,6,No
+5163,54,Sales,4928,No,1,22,No
+5164,33,Human Resources,7939,No,3,11,No
+5165,43,Sales,2630,No,2,17,No
+5166,56,Sales,4832,No,3,23,No
+5167,22,Sales,3236,No,2,22,No
+5168,42,Research & Development,6347,Yes,3,14,No
+5169,53,Research & Development,2732,Yes,2,14,Yes
+5170,28,Human Resources,8255,No,2,20,No
+5171,37,Research & Development,3435,No,1,7,No
+5172,21,Sales,8233,No,1,19,No
+5173,41,Sales,10067,No,4,26,No
+5174,54,Research & Development,3843,No,2,27,No
+5175,50,Research & Development,13003,Yes,2,22,No
+5176,45,Research & Development,2864,No,1,6,No
+5177,33,Research & Development,16200,No,4,13,No
+5178,47,Research & Development,13481,No,2,10,No
+5179,30,Research & Development,11942,No,3,22,No
+5180,51,Research & Development,11147,No,3,19,No
+5181,40,Research & Development,16116,No,4,10,No
+5182,42,Research & Development,17340,No,2,5,No
+5183,43,Sales,15115,No,2,13,No
+5184,31,Sales,14424,No,1,17,No
+5185,22,Research & Development,11510,No,1,22,No
+5186,25,Research & Development,17296,Yes,2,23,No
+5187,31,Human Resources,6014,No,3,5,No
+5188,39,Research & Development,18086,No,1,21,No
+5189,25,Research & Development,18386,Yes,3,29,No
+5190,39,Research & Development,10656,No,3,22,No
+5191,33,Research & Development,4214,No,3,7,No
+5192,20,Research & Development,3015,No,3,20,No
+5193,39,Research & Development,17253,No,4,7,No
+5194,41,Research & Development,7720,Yes,4,15,No
+5195,59,Research & Development,12120,No,1,15,No
+5196,50,Research & Development,7749,Yes,2,21,No
+5197,50,Sales,14282,No,4,23,No
+5198,47,Research & Development,10510,No,2,1,No
+5199,31,Research & Development,14822,No,1,26,No
+5200,35,Sales,8642,No,3,12,No
+5201,52,Research & Development,14165,No,2,2,No
+5202,54,Research & Development,8378,No,4,18,No
+5203,23,Research & Development,13307,Yes,2,15,No
+5204,29,Sales,7571,Yes,4,7,No
+5205,53,Sales,8442,Yes,2,9,No
+5206,22,Research & Development,11968,No,4,23,No
+5207,50,Research & Development,7159,No,3,28,No
+5208,50,Research & Development,5462,No,2,22,No
+5209,20,Sales,11586,No,1,3,No
+5210,24,Sales,15127,No,2,21,No
+5211,24,Research & Development,4910,No,4,10,No
+5212,21,Research & Development,3088,No,2,2,No
+5213,34,Research & Development,5725,Yes,1,25,Yes
+5214,20,Research & Development,13728,No,3,22,No
+5215,40,Sales,7264,Yes,2,25,No
+5216,56,Research & Development,9587,No,3,25,No
+5217,26,Research & Development,6964,No,3,12,No
+5218,30,Sales,5206,No,3,7,No
+5219,45,Research & Development,15889,No,4,5,No
+5220,21,Sales,14658,No,2,4,No
+5221,49,Research & Development,9666,No,2,1,No
+5222,33,Research & Development,15146,No,1,15,No
+5223,24,Sales,4140,Yes,3,9,No
+5224,50,Sales,16867,No,4,6,No
+5225,51,Research & Development,10753,No,4,14,No
+5226,53,Sales,15908,No,1,2,No
+5227,29,Sales,14141,Yes,2,12,No
+5228,50,Sales,15239,Yes,2,23,No
+5229,46,Sales,5786,No,4,28,No
+5230,37,Research & Development,17943,Yes,4,6,No
+5231,24,Research & Development,17241,No,1,13,No
+5232,36,Sales,17841,No,4,4,No
+5233,30,Research & Development,4192,No,4,22,No
+5234,24,Sales,18348,Yes,1,16,Yes
+5235,57,Research & Development,16966,No,3,29,No
+5236,56,Sales,16760,No,4,11,No
+5237,40,Research & Development,17788,No,2,6,No
+5238,43,Research & Development,7466,No,3,5,No
+5239,49,Sales,13864,No,4,1,No
+5240,35,Sales,12523,No,3,19,No
+5241,41,Research & Development,6453,No,4,7,No
+5242,21,Research & Development,8730,Yes,2,18,No
+5243,38,Sales,5070,Yes,4,10,No
+5244,56,Sales,18976,No,2,10,No
+5245,21,Research & Development,12892,Yes,4,17,No
+5246,30,Research & Development,15141,No,4,24,No
+5247,52,Research & Development,10241,No,3,7,No
+5248,28,Sales,4396,No,1,22,No
+5249,44,Research & Development,5464,No,2,26,No
+5250,25,Research & Development,11802,No,3,21,No
+5251,30,Research & Development,8854,Yes,1,22,Yes
+5252,46,Sales,14502,No,3,1,No
+5253,27,Sales,5418,Yes,2,12,No
+5254,50,Research & Development,15887,No,1,25,No
+5255,46,Research & Development,16839,Yes,1,17,Yes
+5256,24,Research & Development,11122,No,1,16,No
+5257,34,Research & Development,13151,Yes,2,20,No
+5258,21,Research & Development,8612,No,2,15,No
+5259,34,Sales,4582,No,3,29,No
+5260,50,Sales,16053,Yes,4,19,No
+5261,39,Human Resources,6227,No,4,20,No
+5262,22,Research & Development,7503,No,4,17,No
+5263,58,Research & Development,5358,No,4,26,No
+5264,29,Sales,10975,No,3,4,No
+5265,45,Research & Development,3226,No,2,4,No
+5266,29,Research & Development,8583,Yes,3,3,No
+5267,59,Research & Development,11258,Yes,1,8,Yes
+5268,32,Human Resources,8726,No,2,23,No
+5269,40,Sales,16487,No,2,9,No
+5270,53,Research & Development,13057,No,4,2,No
+5271,51,Research & Development,7470,No,3,26,No
+5272,28,Sales,9322,No,4,19,No
+5273,49,Sales,4290,No,2,22,No
+5274,20,Sales,5381,Yes,4,18,No
+5275,31,Research & Development,8043,Yes,1,16,Yes
+5276,54,Research & Development,9630,No,2,29,No
+5277,43,Sales,16634,Yes,1,28,Yes
+5278,59,Sales,5361,No,2,28,No
+5279,29,Research & Development,16839,No,4,18,No
+5280,43,Research & Development,10754,No,2,26,No
+5281,37,Research & Development,11705,Yes,2,18,No
+5282,27,Research & Development,8633,No,3,12,No
+5283,32,Research & Development,5825,No,3,2,No
+5284,35,Sales,6198,No,1,29,No
+5285,33,Research & Development,8473,No,3,21,No
+5286,28,Research & Development,8710,Yes,2,28,No
+5287,28,Research & Development,5857,No,3,1,No
+5288,24,Sales,7667,No,4,23,No
+5289,30,Sales,18414,No,3,16,No
+5290,38,Research & Development,9584,Yes,1,17,Yes
+5291,57,Research & Development,3492,No,2,1,No
+5292,29,Research & Development,8272,No,4,21,No
+5293,35,Research & Development,5096,No,4,23,No
+5294,48,Research & Development,18529,Yes,1,3,Yes
+5295,24,Sales,5449,No,3,23,No
+5296,37,Research & Development,8090,Yes,2,25,No
+5297,54,Human Resources,9737,No,1,27,No
+5298,55,Research & Development,15129,No,4,20,No
+5299,41,Research & Development,2565,No,4,16,No
+5300,43,Research & Development,15394,Yes,4,21,No
+5301,31,Research & Development,6264,No,1,14,No
+5302,58,Research & Development,13833,No,4,16,No
+5303,31,Sales,14024,No,2,24,No
+5304,54,Research & Development,13271,No,4,9,No
+5305,38,Research & Development,3919,No,1,21,No
+5306,56,Sales,7977,No,1,28,No
+5307,33,Sales,15145,No,4,21,No
+5308,42,Sales,3915,No,1,2,No
+5309,59,Sales,11067,Yes,3,25,No
+5310,41,Research & Development,7924,Yes,1,13,Yes
+5311,30,Research & Development,8707,No,3,22,No
+5312,21,Research & Development,10869,Yes,1,5,Yes
+5313,29,Human Resources,3261,No,1,21,No
+5314,24,Research & Development,6378,No,1,20,No
+5315,49,Research & Development,3782,Yes,4,17,Yes
+5316,40,Research & Development,18326,Yes,1,6,Yes
+5317,52,Research & Development,6113,Yes,2,17,No
+5318,44,Research & Development,6946,Yes,4,26,No
+5319,26,Research & Development,7136,No,3,2,No
+5320,59,Research & Development,5883,No,2,7,No
+5321,47,Research & Development,9775,No,2,29,No
+5322,35,Research & Development,2529,Yes,2,17,Yes
+5323,56,Research & Development,12201,No,2,24,No
+5324,22,Sales,12146,Yes,1,8,Yes
+5325,38,Research & Development,5103,No,1,23,No
+5326,31,Sales,4980,Yes,2,23,No
+5327,38,Research & Development,11538,No,4,1,No
+5328,30,Research & Development,11921,Yes,2,29,No
+5329,22,Sales,18830,No,3,19,No
+5330,21,Research & Development,5296,Yes,2,25,No
+5331,45,Research & Development,3627,Yes,1,5,Yes
+5332,41,Sales,9002,No,3,5,No
+5333,36,Research & Development,15639,No,4,23,No
+5334,53,Research & Development,18224,No,2,27,No
+5335,34,Sales,15342,No,3,26,No
+5336,31,Research & Development,13097,No,2,24,No
+5337,35,Sales,3787,No,4,22,No
+5338,35,Research & Development,16164,No,4,21,No
+5339,58,Research & Development,6429,No,3,1,No
+5340,25,Research & Development,5763,Yes,4,26,No
+5341,27,Research & Development,4427,No,3,10,No
+5342,44,Sales,12791,No,4,10,No
+5343,38,Sales,16090,No,1,29,No
+5344,38,Research & Development,15175,No,3,25,No
+5345,31,Sales,8471,No,2,22,No
+5346,28,Research & Development,17156,No,3,3,No
+5347,48,Research & Development,10786,Yes,4,28,No
+5348,46,Human Resources,2629,Yes,4,12,Yes
+5349,24,Research & Development,9772,Yes,4,26,No
+5350,45,Research & Development,9588,No,2,12,No

@@ -1,0 +1,1471 @@
+Age,Attrition,Department,Gender,JobRole,TotalWorkingYears,YearsAtCompany,WorkLifeBalance,Attrition_Numeric
+37,No,Research & Development,Male,Manager,19,14,3,0
+36,No,Human Resources,Male,Human Resources,15,0,3,0
+52,No,Sales,Male,Sales Executive,31,6,3,0
+21,No,Research & Development,Male,Manufacturing Director,0,0,3,0
+22,No,Research & Development,Male,Healthcare Representative,0,0,2,0
+18,No,Research & Development,Male,Laboratory Technician,0,0,2,0
+21,No,Research & Development,Female,Manager,2,2,3,0
+29,Yes,Sales,Female,Sales Representative,9,5,4,1
+44,No,Research & Development,Male,Research Director,22,19,3,0
+59,No,Sales,Male,Sales Representative,40,9,3,0
+40,No,Research & Development,Male,Manufacturing Director,18,11,3,0
+42,No,Human Resources,Female,Manager,24,12,3,0
+38,Yes,Sales,Male,Sales Representative,18,14,3,1
+41,No,Research & Development,Female,Laboratory Technician,19,18,4,0
+42,No,Research & Development,Male,Manager,21,16,3,0
+49,No,Research & Development,Male,Research Scientist,31,12,2,0
+49,No,Research & Development,Female,Manufacturing Director,31,1,3,0
+22,No,Research & Development,Female,Manager,1,1,3,0
+53,No,Research & Development,Male,Manufacturing Director,35,10,3,0
+59,No,Research & Development,Male,Research Scientist,39,4,3,0
+59,No,Research & Development,Female,Research Director,37,3,3,0
+56,No,Research & Development,Male,Research Director,38,1,2,0
+33,Yes,Research & Development,Female,Research Scientist,13,13,1,1
+50,No,Research & Development,Male,Manager,29,24,3,0
+38,No,Research & Development,Female,Research Scientist,16,6,3,0
+26,Yes,Sales,Female,Sales Representative,5,5,2,1
+23,No,Research & Development,Male,Manager,1,1,3,0
+52,No,Research & Development,Female,Manufacturing Director,34,1,4,0
+56,No,Research & Development,Male,Healthcare Representative,38,14,2,0
+39,Yes,Research & Development,Male,Manager,17,4,3,1
+58,No,Research & Development,Male,Research Scientist,38,18,3,0
+22,No,Research & Development,Male,Research Scientist,2,2,4,0
+59,No,Research & Development,Female,Research Scientist,39,8,4,0
+40,No,Sales,Male,Sales Executive,21,21,3,0
+34,No,Human Resources,Male,Human Resources,14,14,3,0
+29,No,Sales,Male,Sales Representative,11,11,3,0
+40,No,Research & Development,Male,Laboratory Technician,21,7,3,0
+33,No,Research & Development,Male,Manufacturing Director,13,4,2,0
+20,Yes,Sales,Female,Manager,2,2,3,1
+47,No,Research & Development,Female,Research Director,28,12,2,0
+39,No,Research & Development,Female,Research Director,21,13,3,0
+26,No,Research & Development,Male,Laboratory Technician,4,4,4,0
+46,No,Research & Development,Male,Laboratory Technician,28,15,3,0
+54,Yes,Sales,Male,Sales Representative,35,21,2,1
+40,No,Research & Development,Male,Research Scientist,20,4,2,0
+30,No,Sales,Male,Manager,11,0,3,0
+49,No,Research & Development,Male,Manager,29,18,3,0
+40,No,Research & Development,Male,Laboratory Technician,20,20,3,0
+34,No,Research & Development,Female,Laboratory Technician,13,13,3,0
+57,No,Research & Development,Male,Research Director,35,16,3,0
+38,No,Human Resources,Male,Manager,17,17,2,0
+19,No,Sales,Male,Sales Executive,0,0,2,0
+54,No,Sales,Male,Sales Executive,33,20,2,0
+23,Yes,Sales,Female,Sales Representative,3,3,3,1
+35,No,Research & Development,Male,Research Scientist,16,4,4,0
+47,No,Sales,Male,Sales Executive,26,21,2,0
+39,Yes,Research & Development,Male,Laboratory Technician,21,6,2,1
+50,No,Research & Development,Male,Manager,28,15,3,0
+47,No,Research & Development,Male,Healthcare Representative,29,2,3,0
+34,No,Research & Development,Female,Healthcare Representative,15,11,3,0
+60,Yes,Research & Development,Female,Manufacturing Director,39,13,2,1
+49,No,Research & Development,Female,Research Director,29,19,4,0
+59,No,Sales,Male,Sales Representative,38,0,4,0
+31,No,Research & Development,Female,Laboratory Technician,12,6,3,0
+27,No,Research & Development,Male,Healthcare Representative,8,8,2,0
+53,No,Research & Development,Male,Manufacturing Director,34,22,3,0
+51,No,Research & Development,Female,Manufacturing Director,32,21,3,0
+26,Yes,Sales,Male,Sales Executive,5,3,3,1
+59,No,Research & Development,Male,Manager,40,15,3,0
+45,No,Human Resources,Female,Human Resources,25,10,3,0
+28,No,Sales,Male,Manager,8,8,3,0
+31,Yes,Research & Development,Male,Manager,9,9,4,1
+56,No,Research & Development,Male,Healthcare Representative,37,15,2,0
+36,No,Sales,Female,Manager,17,6,1,0
+32,No,Sales,Female,Sales Executive,13,13,1,0
+45,No,Sales,Female,Manager,27,24,3,0
+41,No,Sales,Male,Manager,22,2,2,0
+25,No,Research & Development,Male,Healthcare Representative,3,3,3,0
+60,No,Research & Development,Male,Manager,38,4,3,0
+26,No,Research & Development,Male,Manager,8,8,2,0
+50,No,Sales,Male,Sales Representative,31,24,3,0
+50,No,Research & Development,Male,Manufacturing Director,29,16,2,0
+36,No,Research & Development,Male,Laboratory Technician,15,0,3,0
+20,No,Research & Development,Female,Research Director,0,0,3,0
+27,No,Research & Development,Male,Manager,9,9,3,0
+57,No,Research & Development,Male,Healthcare Representative,36,12,2,0
+59,No,Sales,Male,Sales Executive,39,6,4,0
+18,Yes,Research & Development,Female,Healthcare Representative,0,0,4,1
+46,No,Sales,Female,Sales Representative,26,23,3,0
+51,No,Research & Development,Female,Manufacturing Director,32,22,3,0
+30,No,Research & Development,Female,Manager,11,11,3,0
+18,Yes,Sales,Male,Manager,0,0,3,1
+51,Yes,Sales,Male,Manager,33,22,3,1
+46,No,Research & Development,Male,Laboratory Technician,27,0,2,0
+30,Yes,Sales,Male,Sales Representative,11,0,3,1
+46,No,Research & Development,Male,Laboratory Technician,26,15,3,0
+56,No,Research & Development,Male,Laboratory Technician,36,1,3,0
+41,No,Research & Development,Female,Research Scientist,21,17,3,0
+43,No,Research & Development,Female,Manager,22,20,2,0
+34,No,Research & Development,Female,Healthcare Representative,12,12,4,0
+24,No,Research & Development,Female,Laboratory Technician,6,6,3,0
+30,No,Research & Development,Female,Research Scientist,10,10,2,0
+22,No,Research & Development,Male,Research Director,4,4,3,0
+43,No,Research & Development,Male,Manufacturing Director,23,4,3,0
+20,No,Sales,Female,Manager,1,1,2,0
+24,No,Research & Development,Female,Healthcare Representative,6,6,3,0
+56,No,Research & Development,Male,Laboratory Technician,35,23,3,0
+18,No,Sales,Female,Manager,0,0,3,0
+34,Yes,Research & Development,Male,Manager,12,12,3,1
+60,No,Research & Development,Male,Research Scientist,40,17,2,0
+42,No,Research & Development,Female,Laboratory Technician,22,3,3,0
+20,No,Research & Development,Male,Manager,2,2,3,0
+32,Yes,Sales,Male,Sales Representative,12,12,2,1
+46,No,Sales,Male,Sales Representative,27,19,3,0
+60,No,Research & Development,Female,Research Director,38,14,3,0
+49,No,Sales,Male,Sales Executive,27,6,3,0
+43,No,Sales,Female,Sales Executive,21,12,3,0
+33,No,Research & Development,Male,Laboratory Technician,14,1,3,0
+42,No,Sales,Male,Manager,22,8,3,0
+45,No,Research & Development,Female,Manufacturing Director,26,4,3,0
+26,No,Sales,Male,Sales Executive,7,0,3,0
+18,No,Sales,Female,Manager,0,0,2,0
+46,No,Research & Development,Male,Research Director,25,19,4,0
+39,No,Research & Development,Female,Research Director,17,17,3,0
+33,No,Research & Development,Male,Manager,15,15,3,0
+58,No,Research & Development,Male,Research Director,40,12,4,0
+58,No,Sales,Male,Sales Executive,38,5,3,0
+24,Yes,Sales,Male,Sales Representative,6,6,1,1
+31,Yes,Research & Development,Female,Research Scientist,10,10,3,1
+46,No,Research & Development,Male,Laboratory Technician,27,22,4,0
+36,No,Research & Development,Male,Laboratory Technician,14,14,2,0
+36,No,Research & Development,Male,Research Scientist,18,15,3,0
+19,Yes,Research & Development,Male,Manager,1,1,3,1
+58,No,Research & Development,Female,Laboratory Technician,38,22,4,0
+32,No,Sales,Male,Sales Executive,12,0,2,0
+20,No,Research & Development,Female,Laboratory Technician,1,1,2,0
+28,No,Research & Development,Female,Manufacturing Director,6,4,2,0
+47,No,Sales,Female,Sales Executive,29,5,3,0
+57,No,Research & Development,Male,Healthcare Representative,38,5,4,0
+35,No,Human Resources,Female,Manager,13,4,3,0
+19,No,Human Resources,Female,Manager,0,0,4,0
+49,No,Research & Development,Female,Manufacturing Director,31,24,3,0
+25,No,Research & Development,Male,Healthcare Representative,5,5,3,0
+39,Yes,Research & Development,Female,Healthcare Representative,19,0,1,1
+23,No,Research & Development,Female,Laboratory Technician,3,0,3,0
+29,No,Research & Development,Female,Research Scientist,8,8,2,0
+57,No,Research & Development,Male,Laboratory Technician,38,13,3,0
+53,No,Research & Development,Male,Manufacturing Director,35,7,2,0
+32,No,Research & Development,Female,Healthcare Representative,13,8,2,0
+45,No,Research & Development,Male,Laboratory Technician,25,22,3,0
+35,No,Sales,Female,Sales Executive,16,9,3,0
+19,No,Research & Development,Male,Laboratory Technician,0,0,2,0
+30,No,Research & Development,Male,Manager,11,8,3,0
+32,No,Research & Development,Male,Research Scientist,11,11,3,0
+37,No,Human Resources,Male,Human Resources,16,14,3,0
+46,No,Research & Development,Female,Healthcare Representative,26,3,3,0
+59,Yes,Sales,Female,Sales Representative,40,1,3,1
+46,No,Sales,Female,Sales Executive,24,5,4,0
+20,No,Research & Development,Male,Manager,2,2,2,0
+36,No,Sales,Female,Sales Executive,18,6,2,0
+20,No,Research & Development,Female,Research Director,0,0,2,0
+31,No,Research & Development,Male,Manager,10,10,3,0
+57,No,Research & Development,Male,Manufacturing Director,37,19,3,0
+21,No,Research & Development,Female,Healthcare Representative,2,2,3,0
+28,No,Research & Development,Female,Manufacturing Director,7,7,2,0
+48,No,Sales,Female,Sales Representative,28,20,3,0
+60,No,Research & Development,Male,Research Scientist,39,1,3,0
+49,No,Research & Development,Female,Research Director,27,20,2,0
+44,No,Research & Development,Male,Manager,26,11,3,0
+47,Yes,Research & Development,Male,Manager,25,9,4,1
+60,No,Sales,Male,Sales Executive,40,24,3,0
+19,No,Research & Development,Male,Research Director,0,0,2,0
+26,No,Research & Development,Male,Research Scientist,8,8,3,0
+45,No,Research & Development,Male,Laboratory Technician,24,15,2,0
+48,No,Research & Development,Female,Manufacturing Director,28,9,3,0
+51,No,Research & Development,Female,Manager,32,7,2,0
+32,No,Sales,Male,Sales Representative,11,11,4,0
+42,Yes,Research & Development,Female,Manufacturing Director,22,22,1,1
+53,No,Sales,Male,Sales Representative,35,21,2,0
+25,No,Research & Development,Male,Research Director,3,3,4,0
+26,No,Research & Development,Female,Manager,5,5,3,0
+54,No,Research & Development,Male,Research Scientist,34,7,3,0
+56,No,Sales,Male,Sales Executive,36,11,1,0
+49,No,Sales,Male,Manager,27,16,3,0
+34,No,Research & Development,Male,Healthcare Representative,13,13,4,0
+52,No,Sales,Female,Sales Representative,31,8,3,0
+54,Yes,Sales,Male,Manager,36,24,3,1
+36,No,Research & Development,Male,Healthcare Representative,15,15,4,0
+46,No,Research & Development,Male,Laboratory Technician,24,16,3,0
+24,No,Research & Development,Female,Research Director,3,3,3,0
+45,No,Research & Development,Male,Laboratory Technician,27,7,3,0
+26,No,Sales,Female,Manager,6,6,2,0
+45,No,Sales,Male,Sales Executive,24,8,3,0
+23,No,Research & Development,Male,Research Director,1,1,4,0
+46,No,Research & Development,Male,Healthcare Representative,25,24,3,0
+34,No,Research & Development,Male,Manager,15,9,4,0
+33,No,Sales,Male,Sales Executive,15,8,3,0
+40,No,Sales,Male,Manager,20,3,4,0
+48,No,Sales,Female,Sales Executive,29,10,4,0
+20,No,Sales,Male,Sales Executive,0,0,3,0
+38,No,Research & Development,Female,Manufacturing Director,17,17,3,0
+43,No,Research & Development,Male,Research Director,25,5,3,0
+53,No,Research & Development,Male,Research Scientist,32,17,3,0
+59,No,Sales,Male,Manager,38,3,3,0
+54,No,Research & Development,Female,Healthcare Representative,33,11,3,0
+39,No,Research & Development,Male,Manager,18,8,3,0
+59,No,Research & Development,Male,Research Scientist,40,14,3,0
+29,Yes,Sales,Male,Sales Representative,10,10,3,1
+59,No,Research & Development,Male,Healthcare Representative,37,8,2,0
+30,No,Research & Development,Male,Manager,11,5,3,0
+28,No,Research & Development,Male,Healthcare Representative,10,10,4,0
+33,No,Sales,Male,Manager,11,6,3,0
+25,No,Sales,Male,Sales Executive,5,5,2,0
+57,No,Research & Development,Female,Research Director,38,13,3,0
+57,No,Sales,Male,Sales Representative,39,15,4,0
+19,No,Research & Development,Male,Manufacturing Director,1,1,3,0
+47,No,Research & Development,Male,Research Director,29,19,3,0
+47,No,Sales,Female,Sales Executive,25,8,2,0
+29,Yes,Research & Development,Male,Laboratory Technician,8,8,3,1
+27,No,Sales,Male,Manager,7,7,3,0
+28,Yes,Sales,Male,Sales Representative,6,6,2,1
+32,No,Research & Development,Male,Research Director,10,7,2,0
+33,No,Research & Development,Male,Laboratory Technician,14,2,4,0
+34,Yes,Research & Development,Female,Healthcare Representative,14,14,3,1
+43,No,Research & Development,Female,Laboratory Technician,25,2,2,0
+19,No,Research & Development,Female,Research Director,0,0,3,0
+29,No,Human Resources,Male,Human Resources,9,2,3,0
+43,No,Research & Development,Male,Manufacturing Director,24,5,2,0
+40,Yes,Sales,Male,Sales Representative,19,10,3,1
+35,No,Research & Development,Male,Research Director,15,15,2,0
+49,Yes,Sales,Male,Sales Representative,31,13,3,1
+55,No,Research & Development,Female,Healthcare Representative,33,1,3,0
+20,No,Research & Development,Male,Laboratory Technician,0,0,3,0
+55,No,Research & Development,Male,Healthcare Representative,36,15,3,0
+20,No,Research & Development,Male,Manager,2,2,2,0
+47,No,Sales,Male,Sales Executive,26,20,3,0
+18,No,Research & Development,Male,Manager,0,0,3,0
+47,No,Research & Development,Female,Research Scientist,29,9,3,0
+49,No,Research & Development,Male,Laboratory Technician,27,19,2,0
+45,No,Research & Development,Female,Research Director,26,4,3,0
+38,Yes,Sales,Female,Sales Representative,17,12,3,1
+30,No,Human Resources,Female,Human Resources,12,11,3,0
+44,No,Sales,Male,Manager,24,0,3,0
+53,No,Research & Development,Male,Healthcare Representative,35,19,3,0
+24,No,Research & Development,Male,Research Scientist,3,3,3,0
+39,No,Sales,Female,Manager,18,18,2,0
+27,No,Research & Development,Male,Research Director,7,7,3,0
+56,Yes,Human Resources,Female,Human Resources,35,17,3,1
+32,No,Human Resources,Male,Human Resources,14,14,1,0
+32,No,Sales,Male,Manager,13,6,3,0
+21,Yes,Research & Development,Male,Research Director,3,3,3,1
+49,No,Research & Development,Male,Manager,28,24,2,0
+40,No,Sales,Male,Sales Executive,20,15,3,0
+23,No,Research & Development,Female,Research Scientist,3,3,4,0
+41,No,Research & Development,Female,Research Director,19,6,3,0
+37,No,Research & Development,Female,Manager,17,10,3,0
+54,No,Sales,Female,Sales Representative,34,16,2,0
+37,No,Sales,Female,Sales Representative,16,4,4,0
+29,No,Research & Development,Male,Laboratory Technician,10,0,3,0
+50,No,Research & Development,Female,Research Scientist,31,2,2,0
+45,No,Research & Development,Male,Manager,24,15,3,0
+25,No,Human Resources,Male,Manager,5,5,1,0
+18,Yes,Research & Development,Female,Healthcare Representative,0,0,2,1
+54,No,Research & Development,Male,Research Director,35,3,2,0
+39,No,Sales,Male,Sales Representative,18,11,2,0
+23,No,Sales,Male,Sales Executive,5,0,2,0
+38,Yes,Sales,Male,Sales Representative,18,16,3,1
+49,No,Sales,Female,Sales Executive,28,23,4,0
+52,No,Research & Development,Male,Laboratory Technician,33,14,3,0
+32,Yes,Research & Development,Male,Manager,14,14,3,1
+22,No,Sales,Male,Sales Representative,4,4,3,0
+23,No,Sales,Male,Sales Executive,4,4,3,0
+42,No,Sales,Female,Sales Executive,24,9,3,0
+57,No,Sales,Male,Sales Representative,38,10,3,0
+46,No,Research & Development,Male,Manufacturing Director,25,17,3,0
+24,No,Research & Development,Female,Research Scientist,2,1,3,0
+57,No,Sales,Female,Sales Executive,37,5,3,0
+30,No,Research & Development,Female,Research Scientist,9,9,3,0
+55,No,Sales,Female,Manager,35,23,3,0
+35,Yes,Sales,Male,Manager,15,6,3,1
+19,Yes,Sales,Male,Sales Representative,0,0,4,1
+25,No,Research & Development,Male,Laboratory Technician,3,3,3,0
+28,No,Research & Development,Female,Healthcare Representative,8,8,2,0
+50,No,Research & Development,Male,Laboratory Technician,30,17,3,0
+55,No,Research & Development,Male,Research Director,34,9,3,0
+44,No,Research & Development,Male,Manufacturing Director,22,6,3,0
+37,No,Research & Development,Male,Research Director,15,3,3,0
+29,Yes,Research & Development,Male,Manufacturing Director,9,9,2,1
+60,No,Research & Development,Female,Research Director,38,16,4,0
+48,No,Research & Development,Male,Healthcare Representative,27,3,3,0
+44,Yes,Research & Development,Female,Manager,25,20,3,1
+49,No,Research & Development,Female,Healthcare Representative,29,4,2,0
+27,Yes,Sales,Male,Sales Representative,9,0,3,1
+20,No,Research & Development,Male,Healthcare Representative,0,0,3,0
+44,No,Research & Development,Male,Research Scientist,24,21,3,0
+52,No,Research & Development,Male,Laboratory Technician,33,22,3,0
+48,Yes,Sales,Female,Sales Representative,30,10,3,1
+32,No,Research & Development,Male,Laboratory Technician,14,0,2,0
+33,No,Research & Development,Male,Manager,15,7,3,0
+30,No,Research & Development,Male,Manufacturing Director,11,3,3,0
+52,No,Research & Development,Female,Research Director,30,24,3,0
+28,No,Research & Development,Female,Laboratory Technician,10,10,3,0
+38,No,Research & Development,Female,Research Director,16,14,2,0
+28,No,Research & Development,Female,Research Director,7,7,2,0
+47,No,Sales,Male,Sales Representative,28,17,1,0
+52,No,Human Resources,Female,Human Resources,30,2,2,0
+39,No,Research & Development,Male,Healthcare Representative,21,17,3,0
+55,No,Research & Development,Female,Research Director,37,6,2,0
+48,No,Sales,Female,Sales Executive,26,16,3,0
+31,No,Research & Development,Male,Manager,9,9,3,0
+41,No,Research & Development,Female,Manufacturing Director,20,17,3,0
+49,No,Research & Development,Female,Laboratory Technician,30,19,3,0
+53,No,Research & Development,Male,Manufacturing Director,33,7,3,0
+49,No,Human Resources,Female,Manager,28,10,1,0
+32,No,Sales,Male,Manager,11,2,2,0
+60,Yes,Sales,Male,Sales Representative,39,24,3,1
+52,Yes,Research & Development,Male,Research Director,34,6,3,1
+20,No,Research & Development,Male,Healthcare Representative,0,0,4,0
+33,No,Research & Development,Female,Laboratory Technician,14,9,3,0
+22,No,Research & Development,Female,Laboratory Technician,4,4,3,0
+38,No,Research & Development,Female,Research Scientist,17,11,3,0
+27,No,Sales,Male,Sales Representative,8,8,3,0
+36,Yes,Sales,Female,Sales Executive,18,18,2,1
+42,No,Research & Development,Male,Manager,22,14,2,0
+21,No,Human Resources,Female,Manager,0,0,3,0
+46,No,Sales,Male,Sales Executive,28,20,4,0
+36,No,Research & Development,Male,Healthcare Representative,18,4,3,0
+60,No,Research & Development,Female,Research Director,39,12,3,0
+19,No,Research & Development,Male,Research Scientist,0,0,2,0
+27,No,Research & Development,Male,Research Director,5,5,3,0
+60,No,Research & Development,Male,Research Director,40,21,3,0
+42,No,Sales,Male,Sales Representative,21,21,3,0
+37,No,Research & Development,Male,Manager,15,9,3,0
+36,No,Research & Development,Male,Healthcare Representative,18,7,3,0
+40,Yes,Research & Development,Male,Manufacturing Director,20,8,3,1
+41,No,Research & Development,Male,Manufacturing Director,21,5,2,0
+28,No,Sales,Female,Sales Executive,6,6,3,0
+51,No,Sales,Male,Sales Representative,33,17,3,0
+45,No,Research & Development,Female,Research Scientist,25,9,3,0
+22,No,Research & Development,Female,Manager,0,0,2,0
+22,No,Research & Development,Male,Manager,2,2,3,0
+38,No,Research & Development,Female,Laboratory Technician,20,12,3,0
+29,No,Research & Development,Female,Manager,11,10,4,0
+21,No,Research & Development,Female,Laboratory Technician,2,1,3,0
+59,No,Research & Development,Male,Healthcare Representative,37,7,3,0
+37,No,Research & Development,Male,Research Scientist,16,16,3,0
+55,No,Research & Development,Female,Healthcare Representative,35,2,3,0
+42,No,Research & Development,Female,Manager,24,22,2,0
+31,No,Research & Development,Female,Healthcare Representative,11,11,2,0
+28,No,Research & Development,Male,Healthcare Representative,8,2,2,0
+49,No,Research & Development,Female,Healthcare Representative,28,20,2,0
+28,No,Sales,Female,Sales Executive,10,10,1,0
+35,No,Sales,Male,Manager,16,6,3,0
+44,Yes,Research & Development,Male,Research Director,22,17,3,1
+35,No,Research & Development,Male,Healthcare Representative,15,15,3,0
+40,No,Research & Development,Female,Laboratory Technician,19,19,3,0
+28,No,Research & Development,Female,Manager,7,7,3,0
+38,No,Research & Development,Female,Healthcare Representative,16,16,3,0
+22,Yes,Sales,Male,Manager,0,0,2,1
+40,No,Research & Development,Male,Research Director,22,3,3,0
+58,No,Research & Development,Male,Manager,38,3,3,0
+42,No,Research & Development,Male,Manufacturing Director,22,16,3,0
+58,No,Research & Development,Female,Research Director,36,22,3,0
+27,No,Research & Development,Female,Laboratory Technician,8,1,3,0
+39,No,Sales,Female,Manager,19,14,3,0
+36,No,Research & Development,Female,Manufacturing Director,15,12,3,0
+18,No,Human Resources,Male,Human Resources,0,0,3,0
+24,No,Sales,Male,Manager,4,4,2,0
+21,No,Research & Development,Female,Manager,3,3,3,0
+18,No,Research & Development,Female,Manufacturing Director,0,0,3,0
+32,No,Research & Development,Male,Laboratory Technician,11,11,3,0
+57,No,Research & Development,Male,Laboratory Technician,39,22,4,0
+29,No,Research & Development,Male,Research Scientist,7,7,2,0
+39,No,Sales,Female,Sales Representative,17,0,3,0
+39,No,Research & Development,Male,Research Director,19,8,3,0
+34,Yes,Research & Development,Male,Manufacturing Director,16,15,3,1
+46,No,Sales,Male,Sales Representative,24,8,3,0
+31,No,Research & Development,Male,Manager,10,10,3,0
+37,No,Sales,Female,Manager,19,1,3,0
+50,No,Research & Development,Male,Research Scientist,30,9,3,0
+60,No,Research & Development,Female,Manufacturing Director,40,24,3,0
+32,No,Sales,Female,Sales Executive,10,10,2,0
+29,No,Research & Development,Female,Manufacturing Director,10,10,3,0
+57,Yes,Sales,Male,Sales Executive,35,1,2,1
+37,No,Sales,Female,Sales Executive,17,12,3,0
+47,No,Sales,Male,Sales Representative,27,23,3,0
+55,No,Research & Development,Female,Research Director,35,2,2,0
+20,Yes,Research & Development,Female,Manufacturing Director,0,0,3,1
+45,No,Sales,Male,Manager,27,2,2,0
+43,No,Sales,Male,Sales Executive,25,22,3,0
+47,No,Human Resources,Male,Manager,25,9,3,0
+30,No,Research & Development,Male,Healthcare Representative,12,5,3,0
+30,No,Research & Development,Male,Research Scientist,8,8,2,0
+19,Yes,Sales,Male,Sales Executive,1,1,3,1
+54,No,Research & Development,Male,Healthcare Representative,36,13,3,0
+55,No,Sales,Male,Sales Executive,37,8,2,0
+19,Yes,Sales,Male,Sales Representative,0,0,3,1
+53,No,Research & Development,Male,Laboratory Technician,33,7,2,0
+43,No,Sales,Male,Manager,22,5,3,0
+28,No,Sales,Male,Sales Executive,10,10,3,0
+25,No,Research & Development,Male,Healthcare Representative,7,7,2,0
+57,No,Sales,Male,Manager,36,14,2,0
+60,No,Research & Development,Female,Research Director,38,19,3,0
+39,Yes,Sales,Male,Sales Executive,19,5,1,1
+37,Yes,Research & Development,Male,Manufacturing Director,15,15,2,1
+25,No,Sales,Male,Manager,5,5,3,0
+46,No,Research & Development,Female,Manufacturing Director,27,9,3,0
+57,No,Research & Development,Female,Healthcare Representative,37,18,3,0
+43,No,Sales,Female,Sales Representative,21,7,3,0
+47,No,Research & Development,Female,Research Director,27,4,3,0
+34,Yes,Research & Development,Male,Manager,15,9,3,1
+37,No,Human Resources,Male,Human Resources,18,10,3,0
+33,No,Human Resources,Male,Manager,15,15,4,0
+60,No,Research & Development,Female,Manager,40,13,3,0
+24,No,Research & Development,Female,Research Director,3,3,3,0
+33,Yes,Research & Development,Female,Laboratory Technician,11,1,1,1
+44,No,Research & Development,Male,Research Director,23,16,2,0
+40,No,Research & Development,Female,Manufacturing Director,19,14,2,0
+41,No,Sales,Male,Sales Executive,19,19,3,0
+26,No,Sales,Male,Sales Representative,5,2,3,0
+52,Yes,Sales,Male,Sales Representative,31,2,1,1
+37,No,Sales,Male,Manager,16,2,3,0
+54,No,Research & Development,Male,Manager,35,2,3,0
+59,No,Research & Development,Female,Laboratory Technician,37,17,4,0
+34,No,Research & Development,Male,Laboratory Technician,12,5,3,0
+48,No,Research & Development,Male,Manager,26,13,3,0
+25,Yes,Research & Development,Male,Research Scientist,4,2,3,1
+32,No,Sales,Male,Sales Executive,13,0,3,0
+48,No,Research & Development,Female,Manager,26,9,3,0
+47,No,Research & Development,Female,Laboratory Technician,27,12,3,0
+37,No,Research & Development,Female,Laboratory Technician,15,8,3,0
+56,No,Sales,Female,Sales Executive,38,21,3,0
+29,Yes,Research & Development,Female,Manager,9,9,2,1
+34,No,Research & Development,Male,Manager,12,12,3,0
+59,No,Research & Development,Female,Laboratory Technician,38,1,2,0
+47,No,Sales,Male,Sales Executive,25,9,2,0
+46,No,Research & Development,Male,Manager,27,24,2,0
+36,No,Sales,Male,Sales Executive,17,11,3,0
+28,No,Sales,Female,Manager,6,6,2,0
+51,No,Research & Development,Female,Research Scientist,30,2,3,0
+24,Yes,Research & Development,Male,Healthcare Representative,3,3,3,1
+51,No,Human Resources,Female,Human Resources,30,0,3,0
+37,No,Research & Development,Female,Manager,15,14,4,0
+55,No,Research & Development,Male,Healthcare Representative,33,22,2,0
+41,No,Sales,Male,Manager,23,12,3,0
+27,No,Sales,Female,Sales Executive,8,6,2,0
+49,No,Human Resources,Male,Manager,29,1,4,0
+32,Yes,Sales,Female,Sales Representative,12,12,2,1
+54,No,Research & Development,Male,Healthcare Representative,35,19,3,0
+37,No,Research & Development,Male,Laboratory Technician,19,10,2,0
+20,No,Sales,Female,Sales Representative,1,1,3,0
+54,No,Research & Development,Female,Manufacturing Director,36,15,2,0
+57,No,Research & Development,Female,Research Scientist,39,13,3,0
+25,No,Sales,Female,Sales Executive,4,4,3,0
+57,No,Research & Development,Female,Healthcare Representative,38,14,4,0
+40,No,Research & Development,Female,Manager,20,19,3,0
+57,No,Research & Development,Male,Research Director,35,18,3,0
+28,No,Research & Development,Male,Laboratory Technician,6,6,2,0
+25,No,Research & Development,Male,Manager,6,6,3,0
+46,No,Research & Development,Female,Laboratory Technician,24,3,2,0
+47,No,Research & Development,Male,Manager,29,5,3,0
+27,No,Research & Development,Male,Research Scientist,5,5,2,0
+56,No,Sales,Male,Sales Executive,38,9,3,0
+45,Yes,Research & Development,Female,Research Scientist,27,2,3,1
+53,No,Human Resources,Female,Manager,33,20,3,0
+30,No,Research & Development,Male,Research Scientist,8,0,3,0
+49,Yes,Research & Development,Female,Research Scientist,29,5,2,1
+53,No,Sales,Male,Sales Executive,31,4,1,0
+54,No,Research & Development,Male,Laboratory Technician,36,22,4,0
+43,No,Human Resources,Female,Manager,21,14,3,0
+39,No,Research & Development,Male,Manager,19,19,3,0
+21,No,Human Resources,Female,Human Resources,0,0,3,0
+48,No,Research & Development,Male,Laboratory Technician,28,19,3,0
+35,Yes,Sales,Male,Sales Representative,14,14,2,1
+55,No,Research & Development,Female,Laboratory Technician,36,12,3,0
+41,No,Human Resources,Male,Manager,21,5,3,0
+40,No,Research & Development,Female,Healthcare Representative,18,4,3,0
+39,Yes,Research & Development,Female,Manager,18,1,4,1
+19,No,Human Resources,Male,Manager,0,0,2,0
+48,No,Research & Development,Male,Manufacturing Director,27,23,3,0
+28,No,Research & Development,Male,Laboratory Technician,8,8,3,0
+45,No,Sales,Male,Manager,25,11,3,0
+49,No,Research & Development,Male,Research Director,27,21,2,0
+22,No,Research & Development,Male,Research Scientist,2,2,3,0
+55,No,Research & Development,Male,Research Scientist,33,6,3,0
+27,No,Sales,Male,Manager,9,9,2,0
+57,No,Research & Development,Female,Manager,36,13,3,0
+41,No,Research & Development,Female,Manufacturing Director,19,6,1,0
+52,No,Human Resources,Female,Human Resources,31,8,3,0
+40,No,Sales,Male,Sales Executive,22,13,3,0
+34,No,Research & Development,Female,Manager,13,13,3,0
+18,Yes,Research & Development,Male,Manager,0,0,2,1
+48,No,Research & Development,Female,Research Scientist,28,16,4,0
+48,No,Research & Development,Female,Manufacturing Director,27,24,2,0
+59,No,Research & Development,Male,Research Scientist,38,20,3,0
+59,No,Research & Development,Female,Manager,40,12,2,0
+51,No,Research & Development,Female,Manufacturing Director,32,17,3,0
+26,No,Research & Development,Female,Manufacturing Director,6,6,3,0
+39,No,Human Resources,Female,Manager,17,16,3,0
+30,No,Human Resources,Male,Human Resources,12,5,2,0
+42,No,Sales,Male,Sales Executive,20,11,1,0
+35,Yes,Research & Development,Male,Healthcare Representative,13,5,2,1
+29,No,Research & Development,Female,Manager,8,2,4,0
+57,Yes,Sales,Male,Sales Representative,39,14,3,1
+34,No,Sales,Female,Manager,16,2,3,0
+32,No,Research & Development,Male,Research Director,12,12,3,0
+59,No,Sales,Male,Manager,40,14,4,0
+32,No,Sales,Male,Manager,10,0,3,0
+32,No,Sales,Female,Manager,12,12,3,0
+56,No,Sales,Male,Manager,36,2,3,0
+30,No,Research & Development,Male,Manufacturing Director,8,4,2,0
+34,Yes,Research & Development,Male,Healthcare Representative,13,13,3,1
+49,No,Sales,Male,Manager,28,3,3,0
+26,Yes,Sales,Male,Manager,4,4,3,1
+57,No,Research & Development,Female,Laboratory Technician,39,8,2,0
+37,No,Research & Development,Male,Manager,18,17,3,0
+43,No,Research & Development,Male,Manager,22,9,3,0
+44,Yes,Sales,Female,Sales Representative,25,7,3,1
+38,No,Human Resources,Female,Manager,18,12,3,0
+35,No,Research & Development,Female,Laboratory Technician,15,1,3,0
+30,No,Research & Development,Male,Research Director,8,8,3,0
+33,No,Research & Development,Female,Healthcare Representative,11,11,4,0
+26,No,Human Resources,Female,Human Resources,4,4,3,0
+29,No,Sales,Female,Manager,8,6,3,0
+55,No,Sales,Male,Sales Executive,36,10,3,0
+36,No,Research & Development,Male,Research Scientist,16,4,3,0
+24,No,Research & Development,Female,Laboratory Technician,5,5,3,0
+52,Yes,Research & Development,Male,Laboratory Technician,31,7,3,1
+35,Yes,Research & Development,Male,Manufacturing Director,16,9,3,1
+33,No,Sales,Female,Sales Executive,14,1,3,0
+56,Yes,Sales,Female,Sales Representative,34,2,2,1
+21,No,Human Resources,Male,Manager,2,2,2,0
+42,No,Human Resources,Female,Manager,23,4,3,0
+49,No,Research & Development,Male,Research Scientist,30,15,3,0
+57,No,Sales,Male,Sales Executive,39,9,2,0
+30,No,Sales,Female,Sales Executive,10,10,3,0
+34,Yes,Sales,Male,Sales Representative,14,14,1,1
+54,No,Research & Development,Male,Research Director,35,15,2,0
+23,No,Research & Development,Female,Laboratory Technician,1,1,3,0
+36,No,Research & Development,Male,Laboratory Technician,14,1,3,0
+30,No,Human Resources,Male,Human Resources,8,8,3,0
+43,No,Research & Development,Female,Healthcare Representative,23,21,3,0
+31,No,Research & Development,Female,Healthcare Representative,10,0,3,0
+48,Yes,Sales,Female,Manager,29,23,3,1
+21,No,Research & Development,Female,Laboratory Technician,1,1,1,0
+56,No,Research & Development,Male,Research Director,34,20,4,0
+25,No,Research & Development,Female,Manager,5,5,3,0
+42,No,Sales,Male,Sales Executive,22,17,3,0
+30,No,Research & Development,Female,Healthcare Representative,10,6,4,0
+49,Yes,Sales,Male,Sales Representative,27,4,3,1
+55,No,Research & Development,Female,Manufacturing Director,34,7,3,0
+55,No,Sales,Male,Sales Representative,37,20,3,0
+45,No,Research & Development,Male,Research Scientist,26,14,3,0
+47,Yes,Research & Development,Female,Laboratory Technician,28,24,3,1
+20,No,Sales,Female,Manager,0,0,3,0
+45,Yes,Research & Development,Female,Research Scientist,24,12,3,1
+20,No,Research & Development,Male,Research Scientist,0,0,3,0
+51,No,Research & Development,Male,Manufacturing Director,33,1,3,0
+33,Yes,Sales,Female,Sales Representative,15,4,2,1
+39,No,Research & Development,Female,Healthcare Representative,19,4,3,0
+49,No,Sales,Female,Sales Representative,29,5,3,0
+55,No,Research & Development,Female,Research Scientist,33,15,3,0
+25,Yes,Research & Development,Female,Laboratory Technician,3,1,2,1
+25,Yes,Research & Development,Male,Research Director,3,3,1,1
+23,No,Research & Development,Female,Healthcare Representative,3,3,2,0
+31,Yes,Research & Development,Female,Research Director,10,0,4,1
+49,No,Research & Development,Female,Healthcare Representative,29,18,2,0
+52,No,Research & Development,Female,Manager,32,2,3,0
+27,No,Sales,Female,Manager,9,9,3,0
+20,Yes,Research & Development,Male,Research Director,0,0,3,1
+29,No,Research & Development,Male,Research Scientist,10,2,3,0
+48,No,Sales,Male,Sales Executive,26,7,4,0
+46,No,Research & Development,Female,Manufacturing Director,25,14,3,0
+22,Yes,Research & Development,Female,Laboratory Technician,1,0,3,1
+42,No,Sales,Male,Sales Representative,20,5,2,0
+58,No,Sales,Female,Manager,36,21,3,0
+48,No,Research & Development,Male,Research Scientist,28,16,3,0
+38,No,Sales,Male,Sales Executive,19,15,3,0
+37,No,Research & Development,Female,Laboratory Technician,17,12,3,0
+56,No,Research & Development,Female,Manager,38,0,3,0
+39,No,Research & Development,Male,Manager,21,2,3,0
+21,No,Human Resources,Male,Manager,0,0,3,0
+30,No,Research & Development,Male,Manager,9,5,3,0
+59,No,Research & Development,Male,Research Director,40,19,2,0
+37,No,Research & Development,Male,Research Director,16,16,1,0
+30,Yes,Research & Development,Male,Research Director,12,2,4,1
+34,No,Research & Development,Male,Healthcare Representative,15,14,4,0
+53,No,Research & Development,Male,Manufacturing Director,35,14,2,0
+50,No,Research & Development,Male,Research Director,28,10,3,0
+18,Yes,Research & Development,Male,Research Director,0,0,3,1
+32,No,Research & Development,Female,Manufacturing Director,13,5,3,0
+30,No,Research & Development,Female,Research Scientist,10,5,3,0
+34,No,Research & Development,Male,Research Director,13,8,3,0
+41,No,Research & Development,Male,Healthcare Representative,22,13,3,0
+25,No,Sales,Male,Sales Executive,4,4,3,0
+44,No,Research & Development,Male,Manager,26,23,3,0
+40,Yes,Sales,Male,Sales Representative,20,5,3,1
+25,No,Research & Development,Male,Laboratory Technician,4,4,3,0
+25,No,Research & Development,Male,Manager,3,3,3,0
+43,No,Research & Development,Female,Manager,21,14,3,0
+30,No,Research & Development,Male,Healthcare Representative,12,12,3,0
+56,No,Research & Development,Male,Manufacturing Director,37,8,3,0
+54,Yes,Research & Development,Female,Laboratory Technician,33,10,3,1
+45,No,Research & Development,Male,Manufacturing Director,27,1,3,0
+42,No,Research & Development,Male,Healthcare Representative,20,5,3,0
+33,No,Research & Development,Male,Manager,11,11,3,0
+19,No,Research & Development,Male,Research Director,0,0,3,0
+35,No,Research & Development,Female,Manufacturing Director,15,13,3,0
+34,No,Research & Development,Male,Manager,14,14,3,0
+47,No,Sales,Male,Sales Executive,25,12,2,0
+56,No,Research & Development,Male,Research Scientist,37,24,1,0
+30,No,Sales,Male,Manager,10,4,3,0
+49,No,Research & Development,Female,Research Director,28,8,2,0
+46,No,Research & Development,Female,Manufacturing Director,26,24,3,0
+47,No,Sales,Male,Manager,26,10,3,0
+35,No,Sales,Male,Sales Executive,15,6,3,0
+30,No,Research & Development,Male,Research Director,8,1,3,0
+60,No,Research & Development,Female,Healthcare Representative,39,23,3,0
+38,No,Sales,Male,Manager,19,11,3,0
+47,No,Sales,Male,Sales Executive,27,4,3,0
+38,No,Research & Development,Male,Manager,18,18,2,0
+34,No,Research & Development,Male,Laboratory Technician,12,1,3,0
+57,No,Research & Development,Male,Laboratory Technician,36,13,2,0
+36,No,Research & Development,Male,Research Scientist,14,6,2,0
+32,No,Research & Development,Male,Healthcare Representative,11,4,2,0
+26,No,Research & Development,Male,Manager,6,3,3,0
+27,No,Research & Development,Male,Manufacturing Director,7,7,3,0
+48,No,Sales,Female,Sales Executive,28,15,3,0
+40,No,Research & Development,Male,Healthcare Representative,20,5,3,0
+47,No,Research & Development,Male,Manufacturing Director,29,20,4,0
+50,Yes,Sales,Female,Sales Representative,30,5,2,1
+26,No,Sales,Male,Sales Representative,6,6,3,0
+18,Yes,Research & Development,Female,Manufacturing Director,0,0,3,1
+52,No,Research & Development,Female,Research Scientist,32,15,3,0
+28,No,Research & Development,Male,Laboratory Technician,8,8,2,0
+51,No,Research & Development,Female,Manager,30,12,3,0
+33,No,Research & Development,Male,Research Director,13,5,2,0
+26,No,Research & Development,Male,Manufacturing Director,6,1,3,0
+49,No,Research & Development,Male,Manufacturing Director,27,7,3,0
+32,No,Research & Development,Male,Laboratory Technician,14,14,3,0
+29,No,Research & Development,Female,Research Scientist,8,8,2,0
+50,No,Research & Development,Female,Manager,28,3,2,0
+31,No,Research & Development,Female,Research Scientist,12,8,2,0
+25,No,Research & Development,Female,Healthcare Representative,6,6,2,0
+25,No,Research & Development,Female,Healthcare Representative,7,6,2,0
+44,No,Sales,Female,Sales Representative,25,20,4,0
+29,No,Research & Development,Male,Laboratory Technician,11,0,3,0
+18,No,Sales,Male,Sales Representative,0,0,2,0
+60,No,Sales,Male,Sales Representative,40,1,3,0
+57,No,Research & Development,Female,Research Director,35,7,3,0
+59,No,Research & Development,Male,Healthcare Representative,40,10,3,0
+28,Yes,Research & Development,Male,Research Scientist,10,4,3,1
+56,No,Research & Development,Male,Research Director,36,17,2,0
+60,No,Sales,Male,Sales Representative,40,11,3,0
+48,No,Research & Development,Male,Research Scientist,28,20,3,0
+34,No,Research & Development,Male,Laboratory Technician,16,16,3,0
+50,Yes,Research & Development,Female,Manager,32,19,4,1
+49,No,Research & Development,Male,Research Scientist,29,18,3,0
+46,No,Research & Development,Female,Healthcare Representative,27,4,3,0
+38,No,Research & Development,Male,Manufacturing Director,18,6,2,0
+38,Yes,Research & Development,Male,Manufacturing Director,17,1,3,1
+57,No,Human Resources,Male,Human Resources,39,16,4,0
+40,No,Research & Development,Male,Research Director,19,12,3,0
+23,No,Research & Development,Male,Manufacturing Director,2,2,2,0
+39,No,Research & Development,Male,Manager,21,4,3,0
+55,No,Research & Development,Male,Laboratory Technician,35,12,1,0
+54,No,Research & Development,Male,Healthcare Representative,32,22,3,0
+25,No,Research & Development,Male,Manager,4,4,3,0
+58,No,Research & Development,Female,Healthcare Representative,38,7,3,0
+52,No,Research & Development,Female,Healthcare Representative,30,10,3,0
+28,No,Research & Development,Male,Laboratory Technician,7,7,3,0
+41,Yes,Sales,Female,Sales Representative,21,9,3,1
+38,No,Research & Development,Male,Manufacturing Director,17,17,3,0
+19,No,Research & Development,Female,Laboratory Technician,0,0,3,0
+57,No,Research & Development,Female,Manager,38,0,3,0
+36,No,Human Resources,Female,Manager,17,6,3,0
+56,No,Research & Development,Male,Manager,38,7,3,0
+45,No,Research & Development,Male,Research Director,23,5,3,0
+34,No,Human Resources,Male,Manager,13,13,4,0
+23,Yes,Sales,Male,Manager,2,2,1,1
+36,No,Sales,Male,Sales Executive,16,6,1,0
+55,No,Research & Development,Male,Laboratory Technician,33,2,3,0
+45,No,Research & Development,Male,Research Director,24,1,3,0
+19,Yes,Sales,Male,Sales Representative,0,0,3,1
+55,No,Sales,Female,Sales Executive,33,17,4,0
+54,No,Research & Development,Female,Manager,35,21,2,0
+21,No,Research & Development,Female,Healthcare Representative,0,0,1,0
+39,No,Research & Development,Male,Research Scientist,18,13,2,0
+43,Yes,Sales,Female,Manager,25,17,3,1
+60,No,Research & Development,Female,Healthcare Representative,38,12,2,0
+53,No,Research & Development,Male,Manager,33,7,3,0
+30,No,Research & Development,Male,Research Director,11,3,3,0
+49,No,Research & Development,Female,Manufacturing Director,31,14,3,0
+34,No,Research & Development,Male,Manager,15,11,2,0
+58,Yes,Research & Development,Male,Laboratory Technician,38,13,3,1
+53,No,Research & Development,Male,Healthcare Representative,35,19,3,0
+36,No,Research & Development,Male,Healthcare Representative,17,6,4,0
+52,No,Research & Development,Female,Research Director,32,23,3,0
+57,No,Research & Development,Female,Laboratory Technician,39,11,3,0
+45,No,Research & Development,Male,Research Director,25,8,4,0
+18,Yes,Research & Development,Male,Laboratory Technician,0,0,2,1
+59,No,Research & Development,Male,Manufacturing Director,38,7,3,0
+35,Yes,Research & Development,Male,Healthcare Representative,14,14,3,1
+57,No,Research & Development,Male,Healthcare Representative,38,1,3,0
+50,No,Research & Development,Female,Manufacturing Director,28,15,2,0
+29,No,Human Resources,Male,Human Resources,7,7,3,0
+25,No,Research & Development,Male,Research Director,5,5,2,0
+41,Yes,Sales,Female,Manager,23,17,3,1
+33,No,Research & Development,Male,Research Director,12,12,2,0
+21,No,Sales,Female,Sales Executive,0,0,3,0
+55,No,Sales,Female,Sales Representative,34,23,3,0
+44,No,Research & Development,Female,Laboratory Technician,24,9,3,0
+26,No,Research & Development,Male,Research Director,6,5,3,0
+33,No,Research & Development,Male,Manager,15,5,2,0
+29,No,Research & Development,Male,Healthcare Representative,7,7,1,0
+48,No,Sales,Male,Manager,28,19,3,0
+41,No,Sales,Female,Sales Executive,21,12,4,0
+31,No,Human Resources,Female,Manager,10,10,3,0
+42,No,Research & Development,Female,Research Director,23,16,3,0
+51,No,Sales,Female,Manager,29,1,3,0
+20,No,Sales,Female,Sales Executive,2,2,4,0
+41,No,Research & Development,Male,Research Scientist,23,6,3,0
+59,No,Research & Development,Male,Laboratory Technician,38,13,3,0
+26,No,Sales,Female,Manager,8,8,3,0
+43,No,Research & Development,Male,Healthcare Representative,23,14,3,0
+37,No,Sales,Male,Sales Executive,15,7,3,0
+57,No,Research & Development,Male,Manufacturing Director,39,8,3,0
+27,No,Sales,Female,Manager,5,5,3,0
+36,No,Research & Development,Male,Manufacturing Director,18,10,3,0
+20,No,Research & Development,Female,Research Scientist,1,1,3,0
+41,Yes,Research & Development,Female,Healthcare Representative,22,19,3,1
+22,No,Sales,Male,Sales Representative,0,0,2,0
+20,No,Sales,Male,Sales Executive,1,1,2,0
+44,No,Research & Development,Male,Research Scientist,25,2,3,0
+33,No,Research & Development,Female,Research Scientist,13,13,3,0
+32,Yes,Sales,Female,Sales Representative,14,14,3,1
+52,No,Research & Development,Female,Healthcare Representative,33,13,2,0
+29,No,Sales,Male,Manager,7,7,3,0
+58,No,Research & Development,Male,Manufacturing Director,38,7,2,0
+43,No,Research & Development,Male,Research Director,24,16,3,0
+51,No,Research & Development,Female,Research Director,29,7,3,0
+40,No,Research & Development,Male,Healthcare Representative,22,4,3,0
+48,No,Sales,Male,Manager,29,11,4,0
+37,No,Research & Development,Male,Research Scientist,15,1,1,0
+29,No,Research & Development,Male,Laboratory Technician,7,7,2,0
+40,No,Sales,Male,Sales Executive,19,12,2,0
+21,Yes,Research & Development,Male,Research Scientist,0,0,2,1
+40,No,Research & Development,Male,Healthcare Representative,19,13,2,0
+18,No,Sales,Male,Sales Executive,0,0,3,0
+42,Yes,Research & Development,Female,Laboratory Technician,24,8,3,1
+19,No,Research & Development,Female,Laboratory Technician,0,0,4,0
+47,No,Sales,Male,Manager,26,19,1,0
+20,No,Research & Development,Female,Manager,0,0,3,0
+38,Yes,Research & Development,Male,Manufacturing Director,18,11,4,1
+42,No,Research & Development,Male,Research Scientist,22,9,2,0
+37,Yes,Sales,Female,Sales Representative,19,19,3,1
+39,No,Research & Development,Female,Research Director,17,4,3,0
+38,No,Research & Development,Female,Research Director,17,17,3,0
+50,No,Sales,Male,Sales Executive,32,6,3,0
+55,No,Sales,Male,Sales Representative,35,12,3,0
+32,No,Research & Development,Female,Research Scientist,13,0,3,0
+32,No,Research & Development,Male,Manufacturing Director,12,5,3,0
+42,No,Research & Development,Male,Manager,23,20,2,0
+38,No,Sales,Female,Manager,20,20,4,0
+41,No,Research & Development,Female,Manager,20,7,3,0
+22,Yes,Research & Development,Female,Manufacturing Director,0,0,3,1
+23,Yes,Sales,Male,Sales Representative,4,4,3,1
+60,Yes,Sales,Female,Manager,38,9,3,1
+40,Yes,Research & Development,Male,Research Director,22,7,2,1
+21,Yes,Sales,Male,Sales Representative,3,1,3,1
+44,No,Research & Development,Female,Manufacturing Director,26,17,3,0
+35,No,Sales,Male,Sales Executive,14,14,3,0
+38,No,Research & Development,Male,Manager,19,19,4,0
+45,No,Research & Development,Female,Manager,23,5,1,0
+52,No,Sales,Male,Sales Executive,32,23,2,0
+39,No,Research & Development,Male,Manager,21,13,3,0
+57,No,Research & Development,Male,Laboratory Technician,35,24,3,0
+40,No,Sales,Male,Sales Executive,18,18,2,0
+20,Yes,Sales,Male,Sales Representative,0,0,3,1
+57,No,Research & Development,Female,Laboratory Technician,38,23,2,0
+27,No,Sales,Female,Sales Representative,6,6,1,0
+42,No,Research & Development,Male,Laboratory Technician,21,21,4,0
+25,No,Research & Development,Female,Manufacturing Director,3,2,3,0
+28,No,Research & Development,Male,Research Scientist,9,0,4,0
+22,No,Research & Development,Male,Research Scientist,3,3,2,0
+54,No,Sales,Female,Sales Representative,35,0,2,0
+55,Yes,Research & Development,Male,Research Scientist,37,13,3,1
+46,No,Research & Development,Female,Research Director,27,0,3,0
+22,No,Research & Development,Male,Research Director,0,0,3,0
+26,No,Sales,Female,Sales Executive,8,3,2,0
+19,No,Research & Development,Male,Healthcare Representative,0,0,3,0
+18,Yes,Research & Development,Male,Research Scientist,0,0,2,1
+57,No,Research & Development,Male,Healthcare Representative,38,3,3,0
+47,No,Research & Development,Female,Manager,27,9,2,0
+28,No,Research & Development,Male,Research Director,9,9,3,0
+45,No,Sales,Female,Sales Representative,24,5,3,0
+29,No,Sales,Male,Sales Representative,7,7,3,0
+56,No,Research & Development,Male,Research Director,34,11,3,0
+43,No,Sales,Male,Manager,22,2,1,0
+30,No,Sales,Female,Manager,10,10,3,0
+25,No,Sales,Female,Manager,7,7,2,0
+45,No,Research & Development,Male,Healthcare Representative,27,9,3,0
+47,No,Research & Development,Female,Research Director,28,21,3,0
+26,Yes,Research & Development,Male,Laboratory Technician,5,5,4,1
+56,No,Research & Development,Female,Research Director,35,10,1,0
+48,No,Sales,Female,Manager,30,15,3,0
+38,Yes,Sales,Male,Sales Representative,18,16,3,1
+51,No,Sales,Male,Sales Executive,30,13,3,0
+48,No,Research & Development,Female,Manager,26,15,3,0
+42,No,Research & Development,Female,Research Director,20,13,3,0
+29,No,Human Resources,Male,Manager,8,5,2,0
+18,No,Sales,Male,Sales Executive,0,0,3,0
+39,No,Research & Development,Male,Manager,17,16,3,0
+57,No,Sales,Male,Manager,37,22,3,0
+54,No,Sales,Female,Sales Representative,36,9,3,0
+18,No,Research & Development,Female,Laboratory Technician,0,0,3,0
+18,Yes,Research & Development,Male,Manufacturing Director,0,0,1,1
+59,No,Research & Development,Male,Research Scientist,40,13,3,0
+59,No,Research & Development,Male,Manager,37,19,4,0
+38,No,Research & Development,Male,Healthcare Representative,19,16,3,0
+32,Yes,Sales,Male,Sales Representative,13,8,3,1
+34,No,Research & Development,Male,Research Scientist,13,13,3,0
+39,Yes,Research & Development,Male,Manufacturing Director,20,6,3,1
+55,Yes,Research & Development,Male,Research Director,34,1,3,1
+52,No,Research & Development,Male,Laboratory Technician,33,3,2,0
+33,No,Sales,Male,Manager,12,12,3,0
+25,No,Research & Development,Male,Healthcare Representative,3,3,3,0
+34,No,Research & Development,Male,Manager,12,12,3,0
+34,No,Sales,Male,Sales Representative,15,10,3,0
+43,No,Research & Development,Male,Laboratory Technician,23,4,3,0
+30,No,Research & Development,Male,Healthcare Representative,8,7,2,0
+34,No,Research & Development,Female,Research Director,16,16,3,0
+55,No,Research & Development,Female,Research Scientist,37,19,3,0
+34,No,Research & Development,Female,Manager,13,4,2,0
+31,No,Research & Development,Male,Laboratory Technician,11,1,3,0
+23,No,Research & Development,Female,Manager,2,2,3,0
+52,No,Sales,Female,Sales Representative,33,2,2,0
+31,No,Research & Development,Male,Manager,9,9,2,0
+25,No,Research & Development,Male,Manufacturing Director,5,5,3,0
+32,No,Research & Development,Female,Laboratory Technician,11,6,4,0
+44,No,Research & Development,Male,Manager,23,18,1,0
+30,Yes,Sales,Male,Sales Executive,12,3,3,1
+48,No,Research & Development,Female,Manufacturing Director,29,22,3,0
+52,No,Human Resources,Female,Human Resources,31,13,3,0
+23,Yes,Research & Development,Male,Research Scientist,5,5,3,1
+22,No,Research & Development,Male,Manager,2,2,4,0
+39,No,Research & Development,Male,Healthcare Representative,18,6,3,0
+40,No,Human Resources,Female,Human Resources,22,14,4,0
+42,Yes,Research & Development,Male,Manager,23,20,3,1
+51,Yes,Research & Development,Male,Research Scientist,29,0,3,1
+43,No,Research & Development,Female,Research Scientist,23,11,4,0
+22,Yes,Sales,Male,Sales Representative,1,1,4,1
+43,Yes,Research & Development,Female,Manager,25,18,2,1
+37,No,Sales,Male,Manager,16,16,4,0
+23,Yes,Research & Development,Male,Laboratory Technician,1,1,3,1
+23,No,Research & Development,Female,Research Scientist,2,2,4,0
+35,No,Research & Development,Male,Research Director,14,5,4,0
+21,Yes,Research & Development,Male,Research Scientist,3,3,4,1
+34,No,Research & Development,Male,Research Scientist,12,12,3,0
+31,No,Research & Development,Female,Manager,11,11,2,0
+31,No,Sales,Female,Sales Executive,13,7,2,0
+30,No,Research & Development,Female,Laboratory Technician,8,8,2,0
+24,No,Research & Development,Male,Healthcare Representative,2,2,2,0
+32,No,Research & Development,Male,Laboratory Technician,11,11,3,0
+36,No,Research & Development,Male,Manufacturing Director,17,17,3,0
+60,No,Research & Development,Female,Research Scientist,40,11,3,0
+52,No,Research & Development,Male,Research Director,32,18,3,0
+34,No,Research & Development,Female,Research Scientist,13,13,3,0
+52,No,Sales,Male,Sales Executive,33,2,3,0
+36,No,Sales,Female,Sales Representative,18,14,3,0
+37,No,Research & Development,Female,Research Director,17,16,3,0
+53,No,Research & Development,Female,Research Director,32,5,2,0
+52,Yes,Research & Development,Male,Research Director,34,23,3,1
+49,No,Research & Development,Male,Laboratory Technician,30,18,3,0
+57,No,Research & Development,Male,Research Scientist,38,11,3,0
+41,No,Research & Development,Male,Laboratory Technician,22,3,3,0
+34,No,Sales,Male,Sales Executive,15,15,3,0
+24,No,Sales,Male,Sales Executive,2,2,2,0
+60,No,Research & Development,Male,Laboratory Technician,40,11,3,0
+18,No,Research & Development,Female,Research Director,0,0,2,0
+52,No,Research & Development,Female,Research Scientist,33,1,3,0
+49,No,Sales,Male,Sales Representative,29,6,3,0
+53,No,Research & Development,Female,Laboratory Technician,35,15,2,0
+30,No,Research & Development,Male,Laboratory Technician,12,12,3,0
+23,No,Sales,Male,Manager,3,3,3,0
+31,Yes,Research & Development,Male,Manager,12,12,3,1
+54,No,Sales,Female,Manager,33,13,2,0
+32,No,Research & Development,Male,Research Director,13,0,3,0
+21,No,Research & Development,Male,Healthcare Representative,0,0,2,0
+57,No,Research & Development,Female,Research Director,36,8,3,0
+33,No,Sales,Male,Manager,11,6,3,0
+45,No,Sales,Female,Sales Representative,25,4,2,0
+33,No,Sales,Female,Manager,11,9,3,0
+21,No,Research & Development,Female,Manufacturing Director,1,1,2,0
+43,No,Sales,Male,Manager,21,21,3,0
+45,No,Research & Development,Male,Research Scientist,24,17,1,0
+49,No,Research & Development,Male,Manager,27,6,3,0
+19,No,Sales,Male,Sales Representative,0,0,2,0
+48,No,Research & Development,Male,Healthcare Representative,28,17,3,0
+20,No,Research & Development,Male,Research Director,2,2,3,0
+25,No,Research & Development,Female,Healthcare Representative,3,3,3,0
+41,No,Research & Development,Female,Research Director,21,9,3,0
+32,No,Research & Development,Male,Manager,14,14,3,0
+60,No,Research & Development,Male,Research Director,40,8,4,0
+48,No,Research & Development,Male,Healthcare Representative,28,14,3,0
+26,No,Sales,Male,Sales Representative,8,8,4,0
+56,No,Sales,Female,Manager,38,2,3,0
+19,No,Research & Development,Female,Manager,0,0,3,0
+25,No,Research & Development,Female,Research Scientist,3,3,3,0
+24,No,Research & Development,Female,Laboratory Technician,2,2,3,0
+56,No,Research & Development,Male,Healthcare Representative,36,15,2,0
+59,No,Research & Development,Female,Laboratory Technician,40,22,3,0
+33,Yes,Research & Development,Male,Research Scientist,14,2,3,1
+52,No,Research & Development,Male,Laboratory Technician,32,7,3,0
+47,Yes,Research & Development,Male,Research Scientist,26,1,3,1
+27,No,Research & Development,Male,Research Director,9,9,3,0
+55,No,Research & Development,Male,Manufacturing Director,35,1,2,0
+35,No,Sales,Male,Sales Executive,13,13,3,0
+22,No,Sales,Female,Sales Representative,3,3,3,0
+46,No,Research & Development,Male,Healthcare Representative,27,6,3,0
+56,No,Sales,Male,Manager,37,16,3,0
+51,No,Research & Development,Male,Research Director,30,5,2,0
+60,No,Sales,Female,Manager,38,9,2,0
+40,No,Sales,Male,Manager,19,6,3,0
+22,No,Research & Development,Female,Research Scientist,4,3,4,0
+47,No,Research & Development,Female,Manufacturing Director,27,10,3,0
+23,No,Research & Development,Male,Laboratory Technician,3,3,3,0
+21,No,Research & Development,Female,Manufacturing Director,2,2,3,0
+46,No,Research & Development,Male,Manufacturing Director,27,5,3,0
+40,No,Research & Development,Male,Manager,22,19,3,0
+23,No,Research & Development,Female,Manufacturing Director,2,2,3,0
+49,No,Sales,Male,Manager,27,19,3,0
+59,No,Human Resources,Male,Manager,40,21,3,0
+35,No,Research & Development,Male,Healthcare Representative,15,15,2,0
+32,Yes,Research & Development,Male,Laboratory Technician,12,12,4,1
+57,No,Research & Development,Female,Healthcare Representative,36,14,3,0
+49,No,Research & Development,Male,Healthcare Representative,31,1,3,0
+26,No,Sales,Female,Sales Executive,4,4,2,0
+54,No,Research & Development,Male,Healthcare Representative,36,5,2,0
+27,No,Research & Development,Female,Manager,9,9,3,0
+37,No,Research & Development,Male,Manager,16,0,3,0
+23,No,Research & Development,Male,Research Scientist,1,1,3,0
+20,No,Sales,Female,Manager,0,0,3,0
+59,No,Sales,Male,Manager,40,22,2,0
+28,No,Research & Development,Male,Research Director,6,6,3,0
+60,No,Research & Development,Male,Laboratory Technician,40,18,3,0
+34,No,Research & Development,Female,Laboratory Technician,13,13,3,0
+49,No,Sales,Male,Sales Representative,27,3,4,0
+21,Yes,Sales,Female,Sales Representative,0,0,2,1
+21,No,Research & Development,Male,Manufacturing Director,1,1,3,0
+34,No,Research & Development,Male,Manager,14,14,3,0
+58,No,Sales,Female,Manager,40,5,2,0
+36,No,Research & Development,Female,Manufacturing Director,18,7,3,0
+22,Yes,Sales,Female,Sales Representative,0,0,3,1
+49,No,Research & Development,Female,Manufacturing Director,30,8,3,0
+39,No,Research & Development,Male,Research Director,18,9,3,0
+23,No,Research & Development,Male,Research Scientist,3,3,2,0
+52,Yes,Research & Development,Male,Healthcare Representative,34,9,3,1
+39,No,Research & Development,Female,Research Scientist,18,3,3,0
+18,Yes,Sales,Female,Manager,0,0,3,1
+37,No,Research & Development,Male,Manager,17,11,3,0
+39,No,Research & Development,Male,Healthcare Representative,19,19,2,0
+28,No,Research & Development,Male,Manufacturing Director,10,10,3,0
+30,No,Research & Development,Female,Manager,11,11,4,0
+59,No,Research & Development,Male,Healthcare Representative,39,18,4,0
+20,No,Research & Development,Male,Research Director,1,1,3,0
+26,Yes,Sales,Male,Sales Representative,5,5,3,1
+29,No,Research & Development,Female,Research Director,9,3,3,0
+40,No,Research & Development,Female,Research Director,20,11,3,0
+31,No,Research & Development,Female,Manufacturing Director,12,12,3,0
+50,Yes,Sales,Male,Sales Executive,32,23,1,1
+35,No,Sales,Male,Manager,13,12,1,0
+58,Yes,Sales,Female,Sales Representative,37,3,3,1
+26,No,Research & Development,Female,Research Scientist,6,5,2,0
+40,No,Research & Development,Male,Manager,22,6,3,0
+27,No,Research & Development,Male,Manager,7,7,3,0
+36,No,Research & Development,Male,Manager,15,1,3,0
+22,Yes,Research & Development,Male,Research Director,0,0,2,1
+40,No,Research & Development,Female,Manager,20,9,3,0
+47,No,Research & Development,Male,Laboratory Technician,28,18,3,0
+42,No,Research & Development,Male,Healthcare Representative,24,0,3,0
+45,Yes,Sales,Male,Sales Representative,23,15,3,1
+51,No,Research & Development,Male,Laboratory Technician,31,17,3,0
+42,Yes,Research & Development,Male,Manufacturing Director,20,7,3,1
+27,No,Sales,Male,Manager,8,8,2,0
+31,No,Research & Development,Male,Manufacturing Director,11,11,3,0
+59,No,Sales,Female,Sales Executive,37,10,4,0
+47,No,Research & Development,Male,Research Scientist,27,16,3,0
+58,No,Research & Development,Male,Manufacturing Director,38,24,3,0
+42,No,Sales,Female,Sales Executive,20,6,2,0
+31,No,Sales,Female,Sales Executive,11,2,3,0
+52,Yes,Sales,Female,Sales Representative,33,6,3,1
+51,No,Research & Development,Male,Laboratory Technician,29,5,3,0
+27,No,Research & Development,Male,Research Director,5,2,3,0
+52,No,Research & Development,Male,Research Director,33,7,4,0
+28,No,Research & Development,Male,Manager,9,0,3,0
+28,No,Sales,Male,Manager,9,4,4,0
+38,No,Research & Development,Female,Manager,18,18,3,0
+38,No,Human Resources,Male,Manager,18,18,3,0
+39,No,Research & Development,Male,Manager,18,12,3,0
+24,Yes,Research & Development,Male,Research Scientist,4,4,3,1
+34,Yes,Research & Development,Male,Healthcare Representative,15,15,1,1
+19,No,Sales,Female,Sales Representative,0,0,2,0
+29,Yes,Sales,Male,Sales Representative,10,1,3,1
+59,No,Sales,Female,Sales Representative,40,8,4,0
+35,No,Sales,Female,Manager,13,1,3,0
+28,No,Sales,Male,Sales Executive,10,10,2,0
+33,No,Sales,Male,Manager,14,14,3,0
+35,Yes,Research & Development,Female,Laboratory Technician,15,11,3,1
+52,No,Research & Development,Female,Healthcare Representative,30,8,3,0
+43,No,Research & Development,Male,Healthcare Representative,23,8,4,0
+33,No,Human Resources,Female,Human Resources,13,13,3,0
+23,No,Sales,Male,Sales Executive,1,1,3,0
+60,No,Research & Development,Female,Laboratory Technician,38,4,3,0
+59,No,Sales,Male,Sales Representative,40,8,3,0
+29,Yes,Sales,Male,Manager,10,10,3,1
+30,No,Research & Development,Female,Healthcare Representative,10,10,3,0
+21,No,Research & Development,Male,Healthcare Representative,2,2,3,0
+56,Yes,Sales,Male,Sales Representative,37,16,3,1
+19,Yes,Research & Development,Male,Laboratory Technician,0,0,2,1
+43,No,Sales,Female,Sales Executive,25,13,2,0
+44,No,Research & Development,Female,Healthcare Representative,24,3,2,0
+44,Yes,Sales,Female,Sales Representative,22,9,4,1
+32,No,Human Resources,Male,Manager,10,10,2,0
+25,Yes,Sales,Female,Sales Executive,6,6,3,1
+24,No,Research & Development,Male,Manager,6,6,3,0
+57,No,Sales,Male,Manager,39,4,3,0
+29,Yes,Sales,Female,Sales Representative,9,8,3,1
+30,No,Research & Development,Male,Research Scientist,10,5,3,0
+60,No,Sales,Male,Manager,40,15,3,0
+34,No,Research & Development,Male,Laboratory Technician,15,15,3,0
+34,No,Research & Development,Male,Laboratory Technician,15,15,3,0
+53,No,Research & Development,Female,Manufacturing Director,32,15,4,0
+38,No,Research & Development,Male,Research Scientist,20,10,4,0
+25,Yes,Research & Development,Female,Research Director,6,6,3,1
+22,Yes,Sales,Male,Sales Executive,4,4,4,1
+43,No,Research & Development,Male,Manager,21,18,4,0
+33,No,Sales,Male,Manager,11,2,3,0
+53,No,Research & Development,Female,Research Director,35,15,3,0
+45,No,Research & Development,Female,Manufacturing Director,23,20,3,0
+46,No,Research & Development,Female,Manufacturing Director,24,19,4,0
+29,No,Sales,Female,Sales Executive,7,4,3,0
+54,No,Research & Development,Male,Healthcare Representative,34,8,3,0
+47,No,Research & Development,Female,Manager,27,4,2,0
+40,Yes,Sales,Female,Sales Representative,22,3,2,1
+33,No,Research & Development,Female,Laboratory Technician,15,12,3,0
+31,No,Research & Development,Male,Manufacturing Director,10,10,2,0
+27,No,Research & Development,Male,Healthcare Representative,7,7,4,0
+24,No,Sales,Female,Manager,6,6,2,0
+54,No,Research & Development,Female,Research Director,34,11,3,0
+46,No,Sales,Male,Sales Executive,25,19,2,0
+20,Yes,Research & Development,Female,Healthcare Representative,2,2,2,1
+32,No,Sales,Female,Sales Executive,14,14,2,0
+53,Yes,Sales,Male,Manager,35,6,4,1
+36,No,Human Resources,Female,Human Resources,18,0,3,0
+30,Yes,Research & Development,Male,Manufacturing Director,11,11,3,1
+59,Yes,Sales,Male,Sales Representative,39,6,4,1
+38,No,Research & Development,Male,Research Scientist,18,1,4,0
+54,No,Research & Development,Male,Research Director,34,11,3,0
+44,No,Research & Development,Female,Manager,23,10,3,0
+46,No,Sales,Male,Manager,27,7,3,0
+37,No,Human Resources,Male,Human Resources,17,0,1,0
+42,No,Sales,Male,Sales Executive,22,2,2,0
+23,No,Research & Development,Male,Manager,5,5,3,0
+53,No,Research & Development,Male,Research Director,35,7,1,0
+19,Yes,Sales,Female,Sales Representative,1,1,3,1
+39,No,Research & Development,Male,Healthcare Representative,19,19,3,0
+49,No,Research & Development,Female,Healthcare Representative,31,4,2,0
+33,No,Research & Development,Female,Research Scientist,13,7,3,0
+35,No,Research & Development,Male,Research Scientist,14,14,3,0
+22,No,Research & Development,Female,Manufacturing Director,1,1,3,0
+53,No,Research & Development,Male,Healthcare Representative,31,16,3,0
+47,No,Research & Development,Male,Manager,28,4,3,0
+36,No,Research & Development,Male,Laboratory Technician,18,18,2,0
+40,No,Human Resources,Male,Human Resources,22,18,3,0
+51,No,Research & Development,Male,Research Scientist,32,1,3,0
+30,No,Research & Development,Female,Research Director,11,11,2,0
+60,No,Sales,Male,Manager,38,22,3,0
+46,No,Research & Development,Female,Manufacturing Director,27,14,4,0
+53,No,Sales,Male,Manager,33,7,3,0
+39,No,Sales,Female,Manager,21,21,3,0
+53,No,Research & Development,Male,Manufacturing Director,34,7,3,0
+26,No,Research & Development,Male,Laboratory Technician,6,0,3,0
+56,No,Sales,Male,Sales Representative,37,13,1,0
+36,No,Sales,Male,Sales Representative,16,10,4,0
+55,No,Research & Development,Male,Research Director,34,6,3,0
+23,No,Research & Development,Female,Healthcare Representative,3,3,2,0
+32,No,Research & Development,Male,Manager,10,10,3,0
+37,No,Human Resources,Female,Manager,17,9,3,0
+26,No,Research & Development,Female,Research Director,7,3,2,0
+49,Yes,Sales,Female,Manager,28,20,2,1
+21,No,Research & Development,Male,Manufacturing Director,0,0,1,0
+35,No,Research & Development,Male,Research Director,15,13,3,0
+22,No,Research & Development,Female,Research Director,3,3,1,0
+37,No,Research & Development,Female,Manufacturing Director,16,16,3,0
+40,No,Research & Development,Male,Healthcare Representative,20,20,2,0
+28,No,Research & Development,Male,Research Scientist,8,8,3,0
+54,No,Research & Development,Male,Research Scientist,34,12,4,0
+39,No,Sales,Male,Sales Representative,18,16,3,0
+21,No,Research & Development,Female,Laboratory Technician,3,3,2,0
+46,No,Research & Development,Male,Research Director,27,19,3,0
+51,No,Human Resources,Male,Human Resources,29,3,3,0
+30,No,Sales,Male,Sales Representative,8,4,3,0
+59,No,Sales,Male,Sales Executive,40,17,3,0
+26,No,Human Resources,Female,Human Resources,8,8,2,0
+59,No,Research & Development,Female,Research Director,40,20,2,0
+48,No,Research & Development,Male,Manufacturing Director,28,6,2,0
+24,No,Sales,Female,Manager,5,5,4,0
+21,No,Sales,Male,Sales Representative,2,2,3,0
+36,No,Research & Development,Male,Manufacturing Director,15,12,3,0
+59,No,Sales,Male,Sales Executive,37,17,4,0
+47,No,Research & Development,Male,Healthcare Representative,25,11,3,0
+48,No,Research & Development,Male,Healthcare Representative,28,7,2,0
+52,No,Research & Development,Male,Manager,32,22,2,0
+38,No,Research & Development,Female,Research Director,17,17,4,0
+48,No,Research & Development,Male,Research Scientist,28,4,4,0
+36,No,Research & Development,Female,Manufacturing Director,18,6,3,0
+48,No,Sales,Male,Manager,27,14,3,0
+49,No,Research & Development,Female,Research Scientist,28,2,2,0
+19,No,Research & Development,Female,Healthcare Representative,0,0,2,0
+27,No,Sales,Male,Manager,8,5,3,0
+19,No,Human Resources,Female,Human Resources,1,1,3,0
+19,Yes,Sales,Male,Sales Representative,0,0,3,1
+41,Yes,Sales,Female,Sales Representative,20,0,3,1
+34,No,Sales,Male,Sales Executive,15,15,1,0
+49,No,Research & Development,Female,Manager,27,16,3,0
+33,No,Research & Development,Female,Healthcare Representative,11,10,4,0
+33,No,Research & Development,Male,Research Scientist,14,14,2,0
+56,No,Research & Development,Male,Research Director,36,1,3,0
+48,No,Research & Development,Female,Research Scientist,27,24,3,0
+60,No,Sales,Male,Sales Executive,40,8,3,0
+41,No,Research & Development,Male,Healthcare Representative,19,18,4,0
+18,Yes,Research & Development,Male,Research Scientist,0,0,3,1
+28,No,Research & Development,Male,Research Director,7,7,3,0
+38,No,Sales,Female,Manager,18,6,2,0
+21,No,Research & Development,Male,Manager,0,0,3,0
+24,No,Sales,Male,Manager,3,2,3,0
+43,Yes,Research & Development,Female,Research Scientist,24,1,2,1
+29,No,Research & Development,Female,Manufacturing Director,10,9,4,0
+48,No,Research & Development,Male,Research Director,30,9,3,0
+34,No,Sales,Male,Sales Representative,16,16,3,0
+50,No,Research & Development,Female,Research Scientist,30,15,2,0
+28,No,Sales,Female,Manager,9,0,3,0
+45,No,Research & Development,Male,Healthcare Representative,24,11,3,0
+49,No,Research & Development,Male,Healthcare Representative,30,19,3,0
+18,Yes,Sales,Male,Sales Representative,0,0,3,1
+45,Yes,Sales,Male,Sales Executive,26,24,2,1
+59,Yes,Sales,Male,Sales Executive,38,9,2,1
+24,Yes,Sales,Female,Sales Representative,4,0,3,1
+19,Yes,Sales,Male,Sales Representative,0,0,3,1
+59,No,Sales,Female,Sales Executive,37,10,2,0
+41,No,Sales,Male,Manager,19,3,2,0
+21,No,Sales,Female,Manager,0,0,3,0
+36,No,Sales,Female,Manager,16,16,3,0
+43,No,Research & Development,Male,Manager,22,12,3,0
+28,Yes,Sales,Male,Sales Representative,8,8,3,1
+57,No,Research & Development,Male,Research Scientist,39,14,3,0
+60,Yes,Sales,Female,Sales Representative,40,24,3,1
+28,Yes,Sales,Female,Manager,8,8,2,1
+20,No,Research & Development,Male,Manufacturing Director,0,0,2,0
+29,Yes,Sales,Male,Sales Representative,11,10,3,1
+20,Yes,Research & Development,Male,Laboratory Technician,0,0,2,1
+59,No,Research & Development,Female,Manager,37,0,3,0
+44,No,Sales,Male,Manager,22,19,1,0
+19,Yes,Research & Development,Male,Manager,0,0,2,1
+33,No,Sales,Male,Sales Executive,14,9,2,0
+19,Yes,Sales,Male,Sales Executive,1,1,3,1
+47,No,Research & Development,Female,Manufacturing Director,25,14,3,0
+37,No,Research & Development,Male,Healthcare Representative,17,0,2,0
+55,No,Research & Development,Female,Research Scientist,33,20,2,0
+45,No,Research & Development,Male,Manager,26,14,3,0
+42,No,Human Resources,Male,Human Resources,21,2,3,0
+49,No,Research & Development,Female,Research Scientist,31,0,2,0
+27,No,Research & Development,Female,Manager,5,5,3,0
+59,No,Research & Development,Female,Research Scientist,39,18,3,0
+57,No,Research & Development,Male,Healthcare Representative,37,3,3,0
+50,No,Sales,Male,Manager,30,11,3,0
+30,No,Research & Development,Female,Research Scientist,12,12,3,0
+58,Yes,Sales,Male,Sales Representative,38,1,3,1
+59,No,Research & Development,Male,Research Scientist,39,16,1,0
+54,No,Human Resources,Female,Manager,32,5,3,0
+33,No,Research & Development,Female,Manager,15,11,2,0
+39,No,Research & Development,Female,Healthcare Representative,18,14,4,0
+37,No,Sales,Female,Sales Representative,16,16,2,0
+60,Yes,Research & Development,Female,Healthcare Representative,40,0,3,1
+44,Yes,Sales,Male,Sales Representative,25,13,2,1
+58,No,Sales,Male,Manager,40,22,2,0
+33,No,Research & Development,Male,Research Scientist,14,1,3,0
+51,No,Research & Development,Male,Manufacturing Director,33,3,3,0
+49,No,Sales,Male,Sales Representative,31,19,3,0
+43,Yes,Research & Development,Male,Healthcare Representative,21,1,2,1
+42,No,Research & Development,Male,Manager,22,21,3,0
+19,No,Research & Development,Male,Research Director,0,0,1,0
+29,No,Research & Development,Male,Manager,10,10,3,0
+57,No,Research & Development,Male,Manufacturing Director,38,7,3,0
+26,Yes,Sales,Male,Sales Representative,5,5,3,1
+29,No,Human Resources,Female,Manager,7,0,2,0
+43,No,Human Resources,Male,Human Resources,21,15,3,0
+26,No,Sales,Male,Sales Executive,4,4,3,0
+27,No,Research & Development,Female,Manufacturing Director,6,5,2,0
+49,No,Sales,Male,Manager,27,21,3,0
+51,No,Research & Development,Male,Healthcare Representative,29,18,1,0
+37,No,Research & Development,Male,Healthcare Representative,15,9,3,0
+56,No,Research & Development,Male,Healthcare Representative,34,22,3,0
+19,No,Research & Development,Female,Research Director,0,0,4,0
+18,No,Sales,Male,Sales Executive,0,0,3,0
+53,No,Sales,Female,Manager,34,24,2,0
+41,No,Research & Development,Male,Research Director,19,18,2,0
+44,No,Research & Development,Male,Healthcare Representative,26,2,3,0
+19,No,Human Resources,Male,Manager,1,1,3,0
+48,No,Research & Development,Male,Laboratory Technician,27,2,2,0
+31,No,Research & Development,Male,Manufacturing Director,12,12,3,0
+19,No,Research & Development,Male,Research Scientist,0,0,2,0
+46,No,Sales,Male,Sales Executive,25,16,3,0
+32,No,Sales,Female,Manager,14,14,2,0
+29,No,Research & Development,Male,Research Director,10,9,3,0
+54,No,Research & Development,Female,Research Director,34,5,2,0
+45,Yes,Sales,Female,Sales Representative,26,12,2,1
+37,No,Sales,Male,Sales Executive,16,5,3,0
+56,No,Research & Development,Male,Laboratory Technician,34,11,3,0
+41,No,Human Resources,Male,Human Resources,20,13,3,0
+38,No,Research & Development,Female,Manager,19,16,2,0
+27,No,Research & Development,Male,Healthcare Representative,9,9,3,0
+31,Yes,Sales,Female,Sales Representative,12,12,2,1
+54,No,Research & Development,Male,Laboratory Technician,34,7,3,0
+35,No,Research & Development,Female,Manufacturing Director,13,4,3,0
+41,Yes,Research & Development,Male,Manufacturing Director,19,3,3,1
+31,No,Research & Development,Female,Healthcare Representative,10,5,2,0
+51,No,Human Resources,Male,Manager,32,10,3,0
+29,No,Research & Development,Male,Research Scientist,11,4,3,0
+39,No,Sales,Male,Sales Executive,19,19,4,0
+23,No,Research & Development,Male,Manager,2,2,3,0
+53,No,Research & Development,Female,Manager,34,9,4,0
+53,No,Research & Development,Male,Research Scientist,35,10,3,0
+39,No,Sales,Male,Manager,20,2,2,0
+31,No,Research & Development,Male,Research Director,13,13,3,0
+33,No,Sales,Male,Manager,14,7,3,0
+53,No,Research & Development,Male,Manager,34,20,3,0
+42,No,Human Resources,Female,Manager,21,4,3,0
+49,No,Research & Development,Male,Research Scientist,30,19,3,0
+50,No,Sales,Female,Sales Executive,31,20,3,0
+53,No,Sales,Male,Sales Executive,32,9,3,0
+37,Yes,Sales,Male,Sales Representative,16,7,1,1
+35,No,Sales,Female,Sales Executive,13,13,3,0
+55,No,Sales,Female,Sales Representative,33,8,3,0
+20,No,Research & Development,Male,Research Scientist,0,0,2,0
+40,No,Research & Development,Female,Research Director,20,0,4,0
+49,No,Research & Development,Male,Manufacturing Director,31,22,3,0
+33,Yes,Sales,Male,Sales Executive,12,4,3,1
+22,No,Research & Development,Female,Laboratory Technician,0,0,3,0
+21,Yes,Sales,Male,Manager,2,2,2,1
+38,No,Research & Development,Male,Manager,17,17,3,0
+57,No,Research & Development,Female,Manager,36,9,3,0
+31,No,Research & Development,Female,Research Scientist,9,9,3,0
+56,Yes,Sales,Male,Sales Representative,34,1,3,1
+48,Yes,Research & Development,Male,Laboratory Technician,28,4,1,1
+31,No,Research & Development,Male,Manufacturing Director,9,9,3,0
+23,No,Research & Development,Female,Research Director,1,1,3,0
+29,No,Research & Development,Female,Research Director,7,5,3,0
+33,No,Research & Development,Male,Research Scientist,14,9,3,0
+34,No,Research & Development,Male,Research Scientist,13,13,3,0
+40,No,Sales,Male,Sales Executive,19,19,3,0
+31,No,Research & Development,Female,Research Scientist,9,8,3,0
+24,No,Research & Development,Female,Research Scientist,4,4,3,0
+49,No,Research & Development,Female,Research Scientist,27,17,3,0
+32,No,Research & Development,Female,Manager,12,12,3,0
+34,No,Research & Development,Male,Manufacturing Director,13,6,2,0
+58,No,Research & Development,Male,Manufacturing Director,38,1,3,0
+51,No,Research & Development,Male,Research Scientist,31,15,3,0
+22,Yes,Research & Development,Male,Manager,4,1,3,1
+44,No,Sales,Male,Manager,24,3,3,0
+40,Yes,Sales,Male,Sales Representative,20,1,3,1
+57,No,Sales,Female,Manager,38,16,3,0
+31,No,Research & Development,Female,Manufacturing Director,10,5,2,0
+32,Yes,Research & Development,Male,Manager,10,9,2,1
+60,No,Research & Development,Male,Research Director,40,13,3,0
+50,No,Research & Development,Male,Manager,30,14,2,0
+48,No,Human Resources,Female,Human Resources,29,20,2,0
+52,No,Research & Development,Female,Healthcare Representative,33,11,2,0
+34,No,Research & Development,Male,Manufacturing Director,12,12,2,0
+45,No,Research & Development,Male,Healthcare Representative,23,10,3,0
+36,No,Sales,Male,Sales Executive,15,0,3,0
+40,No,Research & Development,Male,Manager,20,20,4,0
+49,No,Research & Development,Male,Manager,30,7,3,0
+57,No,Research & Development,Female,Healthcare Representative,39,21,3,0
+30,No,Research & Development,Female,Manager,9,5,3,0
+37,No,Research & Development,Male,Research Scientist,17,11,3,0
+52,No,Research & Development,Female,Manager,30,19,3,0
+22,No,Research & Development,Female,Laboratory Technician,2,2,3,0
+26,Yes,Research & Development,Male,Healthcare Representative,4,4,3,1
+46,No,Research & Development,Male,Laboratory Technician,26,11,4,0
+23,No,Research & Development,Female,Manager,5,5,3,0
+42,No,Research & Development,Male,Research Scientist,21,1,3,0
+48,No,Sales,Female,Manager,26,6,4,0
+39,Yes,Sales,Female,Sales Representative,21,8,4,1
+19,No,Research & Development,Female,Research Director,0,0,3,0
+22,No,Research & Development,Female,Manager,4,4,3,0
+44,Yes,Research & Development,Female,Research Scientist,26,24,1,1
+42,No,Research & Development,Female,Healthcare Representative,24,7,2,0
+25,Yes,Sales,Male,Sales Representative,3,0,1,1
+18,No,Research & Development,Male,Laboratory Technician,0,0,3,0
+37,No,Sales,Male,Sales Representative,16,15,2,0
+40,No,Research & Development,Female,Healthcare Representative,22,13,1,0
+49,No,Research & Development,Male,Research Director,27,12,2,0
+28,Yes,Sales,Male,Sales Executive,6,6,3,1
+56,No,Sales,Male,Manager,35,19,3,0
+41,No,Sales,Female,Sales Representative,21,21,2,0
+28,No,Sales,Female,Sales Executive,9,9,3,0
+46,No,Research & Development,Female,Manufacturing Director,27,14,2,0
+43,No,Sales,Male,Manager,25,23,2,0
+33,No,Research & Development,Female,Healthcare Representative,13,13,3,0
+52,No,Sales,Female,Sales Executive,33,12,4,0
+37,No,Research & Development,Male,Research Scientist,19,7,3,0
+20,Yes,Sales,Male,Sales Representative,0,0,3,1
+18,Yes,Research & Development,Male,Manufacturing Director,0,0,4,1
+18,Yes,Research & Development,Female,Research Scientist,0,0,3,1
+34,No,Research & Development,Male,Laboratory Technician,14,9,3,0
+19,No,Sales,Male,Manager,0,0,3,0
+46,No,Research & Development,Female,Manager,27,3,2,0
+37,No,Research & Development,Male,Research Scientist,19,5,3,0
+23,Yes,Research & Development,Male,Laboratory Technician,1,1,3,1
+25,Yes,Research & Development,Female,Laboratory Technician,7,7,3,1
+46,No,Sales,Male,Manager,27,6,2,0
+50,No,Research & Development,Female,Manufacturing Director,31,11,3,0
+20,No,Human Resources,Male,Human Resources,0,0,2,0
+52,No,Research & Development,Female,Laboratory Technician,30,17,3,0
+22,No,Research & Development,Female,Research Director,2,2,3,0
+44,No,Sales,Male,Sales Representative,22,3,3,0
+29,No,Sales,Male,Manager,11,0,2,0
+37,No,Research & Development,Female,Research Director,19,4,3,0
+37,No,Research & Development,Female,Research Scientist,17,6,2,0
+26,No,Sales,Female,Sales Executive,5,5,3,0
+56,No,Research & Development,Female,Healthcare Representative,37,20,3,0
+21,No,Human Resources,Male,Human Resources,1,1,4,0
+36,No,Human Resources,Male,Manager,16,16,4,0
+55,No,Sales,Female,Sales Representative,37,10,3,0
+44,No,Research & Development,Male,Manufacturing Director,25,9,4,0
+60,No,Sales,Male,Sales Executive,40,23,2,0
+30,No,Research & Development,Male,Laboratory Technician,12,6,4,0
+30,No,Research & Development,Male,Manager,12,12,2,0
+39,No,Research & Development,Male,Research Director,19,0,3,0
+45,No,Research & Development,Female,Manufacturing Director,25,0,2,0
+39,Yes,Sales,Male,Sales Representative,21,11,4,1
+60,No,Sales,Male,Sales Representative,40,15,3,0
+36,No,Sales,Female,Sales Executive,17,4,3,0
+25,No,Research & Development,Female,Research Scientist,7,7,4,0
+25,No,Research & Development,Male,Research Director,7,7,3,0
+59,No,Research & Development,Male,Healthcare Representative,39,8,3,0
+43,Yes,Human Resources,Female,Human Resources,23,1,1,1
+43,No,Research & Development,Female,Manufacturing Director,23,11,3,0
+40,No,Sales,Female,Sales Executive,21,21,4,0
+60,No,Research & Development,Female,Manager,40,9,4,0
+30,No,Research & Development,Female,Laboratory Technician,9,1,2,0
+45,No,Sales,Male,Sales Executive,26,14,2,0
+26,Yes,Research & Development,Female,Manager,7,3,3,1
+37,Yes,Sales,Male,Sales Representative,19,18,3,1
+36,No,Sales,Female,Sales Executive,15,15,3,0
+56,No,Research & Development,Female,Research Scientist,38,3,3,0
+29,No,Research & Development,Male,Research Scientist,10,10,3,0
+32,No,Research & Development,Male,Research Director,12,8,4,0
+48,No,Sales,Male,Sales Executive,30,12,2,0
+31,Yes,Research & Development,Male,Research Director,13,9,2,1
+28,No,Research & Development,Female,Manufacturing Director,8,8,2,0
+43,No,Research & Development,Male,Laboratory Technician,22,22,3,0
+59,No,Sales,Female,Manager,38,2,3,0
+44,No,Research & Development,Male,Manager,26,2,3,0
+28,No,Sales,Female,Manager,8,8,4,0
+55,Yes,Sales,Female,Sales Executive,37,15,3,1
+51,No,Research & Development,Female,Manager,31,8,3,0
+60,No,Research & Development,Male,Research Director,40,13,3,0
+36,No,Human Resources,Female,Manager,16,16,3,0
+23,No,Research & Development,Male,Research Director,5,5,3,0
+55,No,Sales,Male,Sales Representative,33,8,3,0
+59,No,Research & Development,Male,Manufacturing Director,38,23,3,0
+45,No,Research & Development,Male,Manufacturing Director,27,22,3,0
+18,Yes,Sales,Female,Manager,0,0,3,1
+52,No,Research & Development,Male,Research Scientist,32,12,2,0
+57,No,Research & Development,Female,Manufacturing Director,36,14,3,0
+25,No,Research & Development,Female,Laboratory Technician,7,7,3,0
+24,Yes,Research & Development,Male,Manufacturing Director,2,2,3,1
+28,No,Research & Development,Female,Research Scientist,9,9,3,0
+56,No,Research & Development,Male,Research Director,34,19,3,0
+21,No,Human Resources,Male,Manager,2,2,3,0
+42,No,Research & Development,Male,Healthcare Representative,23,19,4,0
+29,No,Sales,Female,Sales Executive,11,6,3,0
+43,No,Research & Development,Female,Laboratory Technician,24,3,3,0
+55,No,Sales,Male,Sales Executive,35,16,3,0
+29,Yes,Research & Development,Male,Healthcare Representative,10,8,4,1
+60,No,Human Resources,Female,Human Resources,40,3,3,0
+54,No,Research & Development,Male,Research Scientist,33,2,3,0
+41,No,Research & Development,Female,Research Scientist,20,18,2,0
+33,No,Research & Development,Male,Healthcare Representative,15,8,3,0
+30,No,Research & Development,Male,Manufacturing Director,12,7,2,0
+42,No,Research & Development,Female,Manager,22,6,2,0
+21,Yes,Research & Development,Male,Laboratory Technician,0,0,4,1
+28,Yes,Sales,Female,Sales Representative,6,3,3,1
+49,No,Research & Development,Female,Healthcare Representative,31,18,3,0
+24,No,Research & Development,Male,Manufacturing Director,6,6,3,0
+28,No,Research & Development,Male,Manufacturing Director,7,7,3,0
+45,Yes,Sales,Female,Manager,24,5,1,1
+58,No,Research & Development,Female,Manufacturing Director,38,11,4,0
+40,No,Research & Development,Male,Research Director,19,19,2,0
+40,No,Research & Development,Female,Manufacturing Director,21,3,3,0
+45,No,Sales,Male,Sales Executive,23,1,2,0
+60,Yes,Sales,Male,Sales Executive,40,14,3,1
+43,No,Research & Development,Female,Research Director,24,22,2,0
+42,Yes,Sales,Male,Sales Executive,23,5,3,1
+46,No,Sales,Female,Sales Representative,28,17,3,0
+36,No,Research & Development,Male,Healthcare Representative,17,17,3,0
+50,Yes,Sales,Female,Sales Representative,32,21,3,1
+53,No,Research & Development,Male,Research Scientist,32,4,4,0
+31,No,Research & Development,Male,Healthcare Representative,9,3,3,0
+31,No,Research & Development,Female,Research Scientist,9,9,3,0
+52,No,Research & Development,Male,Manager,33,10,3,0
+47,No,Research & Development,Male,Laboratory Technician,25,8,3,0
+45,Yes,Sales,Male,Sales Executive,27,2,3,1
+34,No,Research & Development,Male,Research Director,13,10,2,0
+20,Yes,Research & Development,Female,Manufacturing Director,1,1,1,1
+33,No,Research & Development,Male,Manufacturing Director,13,8,2,0
+47,No,Sales,Male,Manager,25,23,3,0
+46,No,Research & Development,Male,Manager,24,24,3,0
+32,No,Research & Development,Male,Healthcare Representative,13,9,3,0
+42,No,Research & Development,Male,Laboratory Technician,20,10,4,0
+55,No,Research & Development,Male,Manufacturing Director,33,2,3,0
+59,No,Human Resources,Male,Manager,39,16,3,0
+55,No,Human Resources,Female,Manager,37,10,2,0
+40,No,Research & Development,Female,Manufacturing Director,21,16,3,0
+42,Yes,Human Resources,Male,Manager,23,18,3,1
+59,No,Research & Development,Male,Manufacturing Director,39,3,3,0
+24,Yes,Sales,Male,Sales Representative,4,1,3,1
+39,No,Research & Development,Male,Manufacturing Director,21,21,3,0
+34,No,Research & Development,Male,Laboratory Technician,13,13,2,0
+35,No,Research & Development,Male,Research Director,16,14,3,0
+58,No,Sales,Male,Manager,36,2,3,0
+27,No,Research & Development,Male,Manager,9,9,3,0
+27,No,Research & Development,Male,Manager,8,8,2,0
+24,No,Research & Development,Male,Research Director,6,6,3,0
+55,Yes,Sales,Male,Sales Representative,34,21,3,1
+44,No,Research & Development,Male,Manager,25,12,3,0
+50,No,Sales,Male,Sales Representative,28,17,3,0
+18,No,Human Resources,Male,Human Resources,0,0,3,0
+51,No,Research & Development,Male,Manager,33,19,3,0
+21,No,Sales,Male,Sales Representative,0,0,1,0
+34,No,Research & Development,Male,Healthcare Representative,16,6,3,0
+21,No,Sales,Male,Sales Executive,3,3,3,0
+60,No,Research & Development,Male,Manufacturing Director,40,15,3,0
+43,No,Sales,Male,Manager,25,15,3,0
+21,Yes,Sales,Female,Sales Representative,0,0,1,1
+18,Yes,Sales,Male,Sales Representative,0,0,2,1
+24,Yes,Sales,Male,Sales Executive,4,4,2,1
+47,No,Research & Development,Female,Research Scientist,29,3,3,0
+26,No,Research & Development,Male,Manager,7,2,3,0
+52,Yes,Sales,Male,Sales Executive,32,0,4,1
+25,No,Research & Development,Female,Manufacturing Director,4,2,3,0
+41,No,Research & Development,Female,Research Director,22,18,3,0
+36,No,Sales,Male,Sales Executive,15,8,4,0
+53,No,Sales,Male,Sales Executive,34,13,3,0
+60,No,Sales,Male,Sales Representative,38,18,2,0
+44,No,Research & Development,Male,Healthcare Representative,23,23,3,0
+49,Yes,Sales,Male,Sales Executive,30,23,2,1
+31,No,Research & Development,Male,Manager,10,10,4,0
+35,Yes,Sales,Male,Sales Executive,15,12,4,1
+45,No,Research & Development,Female,Research Scientist,24,21,4,0
+46,No,Sales,Female,Sales Executive,25,15,4,0
+33,No,Human Resources,Male,Manager,14,7,3,0
+52,No,Research & Development,Female,Manager,31,23,3,0
+48,No,Human Resources,Male,Manager,26,15,2,0
+21,Yes,Research & Development,Female,Manager,3,3,3,1
+54,No,Sales,Male,Manager,34,8,2,0
+34,No,Sales,Male,Manager,15,15,3,0

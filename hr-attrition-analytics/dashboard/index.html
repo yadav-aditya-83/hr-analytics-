@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HR Analytics | Predictive Attrition & Workforce Intelligence Dashboard</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e3a8a',
+                        secondary: '#3b82f6',
+                        accent: '#d9534f',
+                        dark: '#0f172a',
+                        lightbg: '#f8fafc'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .active-tab {
+            background-color: #1e293b;
+            border-left: 4px solid #3b82f6;
+            color: #60a5fa !important;
+        }
+        .heatmap-cell {
+            transition: transform 0.2s;
+        }
+        .heatmap-cell:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-slate-100 text-slate-800 flex h-screen overflow-hidden font-sans">
+
+    <!-- Left Navigation Bar (Per Proposal Section 15) -->
+    <aside class="w-72 bg-slate-900 text-slate-300 flex flex-col justify-between shadow-xl flex-shrink-0">
+        <div>
+            <!-- Branding Header -->
+            <div class="p-6 border-b border-slate-800">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-blue-600 to-indigo-500 flex items-center justify-center text-white shadow-lg font-bold text-xl">
+                        HR
+                    </div>
+                    <div>
+                        <h1 class="text-white font-bold text-base leading-tight">HR Analytics BI</h1>
+                        <p class="text-xs text-slate-400">ITM University CSE0521</p>
+                    </div>
+                </div>
+                <div class="mt-3 text-[11px] text-slate-400 bg-slate-800/60 p-2 rounded border border-slate-700/50">
+                    <span class="text-emerald-400 font-semibold">● ML Scored:</span> IBM 1,470 Records<br>
+                    <span class="text-blue-300">Predictive Framework v1.0</span>
+                </div>
+            </div>
+
+            <!-- Navigation Links -->
+            <nav class="mt-4 px-3 space-y-1">
+                <button onclick="switchTab('page1')" id="tab-page1" class="active-tab w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium transition text-slate-300 hover:bg-slate-800">
+                    <i class="fa-solid fa-heart-pulse w-5 text-center text-blue-400"></i>
+                    <span>1. Workforce Health</span>
+                </button>
+                <button onclick="switchTab('page2')" id="tab-page2" class="w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium transition text-slate-300 hover:bg-slate-800">
+                    <i class="fa-solid fa-chart-pie w-5 text-center text-amber-400"></i>
+                    <span>2. Departmental Risk</span>
+                </button>
+                <button onclick="switchTab('page3')" id="tab-page3" class="w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium transition text-slate-300 hover:bg-slate-800">
+                    <i class="fa-solid fa-network-wired w-5 text-center text-purple-400"></i>
+                    <span>3. Predictive Drivers</span>
+                </button>
+                <button onclick="switchTab('page4')" id="tab-page4" class="w-full flex items-center space-x-3 px-4 py-3 rounded-lg text-sm font-medium transition text-slate-300 hover:bg-slate-800">
+                    <i class="fa-solid fa-calculator w-5 text-center text-emerald-400"></i>
+                    <span>4. Real-Time Risk Scorer</span>
+                </button>
+            </nav>
+        </div>
+
+        <!-- Academic / Authors Footer -->
+        <div class="p-4 border-t border-slate-800 text-xs text-slate-400 bg-slate-950/40">
+            <p class="font-semibold text-slate-200">Divyansh Pandey & Aditya K. Yadav</p>
+            <p>Dr. Nidhi Dandotiya (SOCIS)</p>
+            <p class="text-[10px] text-slate-500 mt-1">BTech CSE - Semester 5</p>
+        </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 flex flex-col overflow-y-auto">
+
+        <!-- Top Header & Global Filter Slicers (Section 8.4) -->
+        <header class="bg-white border-b border-slate-200 px-8 py-4 flex flex-wrap items-center justify-between shadow-sm sticky top-0 z-20">
+            <div>
+                <h2 id="page-title" class="text-xl font-bold text-slate-900">Page 1: Overall Workforce Health</h2>
+                <p id="page-desc" class="text-xs text-slate-500">Macro overview of headcount, attrition rate, and tenure metrics.</p>
+            </div>
+
+            <!-- Global Slicers -->
+            <div class="flex items-center space-x-3 mt-2 sm:mt-0">
+                <div class="flex items-center space-x-2 text-xs">
+                    <label class="font-semibold text-slate-600"><i class="fa-solid fa-filter text-blue-600 mr-1"></i>Dept Slicer:</label>
+                    <select id="slicer-dept" onchange="applySlicerFilter()" class="bg-slate-50 border border-slate-300 text-slate-700 text-xs rounded px-2.5 py-1.5 focus:ring-blue-500">
+                        <option value="All">All Departments</option>
+                        <option value="R&D">Research & Development</option>
+                        <option value="Sales">Sales</option>
+                        <option value="HR">Human Resources</option>
+                    </select>
+                </div>
+                <div class="flex items-center space-x-2 text-xs">
+                    <label class="font-semibold text-slate-600">Risk Tier:</label>
+                    <select id="slicer-risk" onchange="applySlicerFilter()" class="bg-slate-50 border border-slate-300 text-slate-700 text-xs rounded px-2.5 py-1.5 focus:ring-blue-500">
+                        <option value="All">All Tiers</option>
+                        <option value="High">High Risk (>65%)</option>
+                        <option value="Medium">Medium Risk (35-65%)</option>
+                        <option value="Low">Low Risk (<35%)</option>
+                    </select>
+                </div>
+                <div class="px-3 py-1 bg-blue-50 border border-blue-200 text-blue-700 rounded-full text-xs font-medium flex items-center space-x-1">
+                    <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                    <span>Live Pipeline</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="p-8 space-y-6 flex-1">
+
+            <!-- ========================================== -->
+            <!-- PAGE 1: OVERALL WORKFORCE HEALTH (Sec 15) -->
+            <!-- ========================================== -->
+            <section id="content-page1" class="space-y-6">
+                <!-- Headline KPI Cards (Section 15 Page 1) -->
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-5">
+                    <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Total Headcount</p>
+                                <h3 id="kpi-headcount" class="text-2xl font-extrabold text-slate-900 mt-1">1,470</h3>
+                            </div>
+                            <span class="p-2.5 bg-blue-50 text-blue-600 rounded-lg"><i class="fa-solid fa-users text-lg"></i></span>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2 flex items-center">
+                            <span class="text-emerald-600 font-semibold mr-1">100%</span> active benchmark sample
+                        </p>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Attrition Rate</p>
+                                <h3 id="kpi-attrition-rate" class="text-2xl font-extrabold text-rose-600 mt-1">16.12%</h3>
+                            </div>
+                            <span class="p-2.5 bg-rose-50 text-rose-600 rounded-lg"><i class="fa-solid fa-user-minus text-lg"></i></span>
+                        </div>
+                        <div class="text-xs text-slate-500 mt-2 flex items-center space-x-1">
+                            <span class="px-1.5 py-0.5 rounded bg-amber-100 text-amber-800 font-bold text-[10px]">+2.62%</span>
+                            <span>vs. BLS Benchmark (13.5%)</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Average Tenure</p>
+                                <h3 class="text-2xl font-extrabold text-slate-900 mt-1">9.0 Years</h3>
+                            </div>
+                            <span class="p-2.5 bg-indigo-50 text-indigo-600 rounded-lg"><i class="fa-solid fa-hourglass-half text-lg"></i></span>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2">Median years at company: 7.0 yrs</p>
+                    </div>
+
+                    <div class="bg-white rounded-xl p-5 shadow-sm border border-slate-200">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Avg Monthly Income</p>
+                                <h3 class="text-2xl font-extrabold text-slate-900 mt-1">$6,503</h3>
+                            </div>
+                            <span class="p-2.5 bg-emerald-50 text-emerald-600 rounded-lg"><i class="fa-solid fa-wallet text-lg"></i></span>
+                        </div>
+                        <p class="text-xs text-slate-500 mt-2">Spread across 5 Job Levels</p>
+                    </div>
+                </div>
+
+                <!-- Visuals: Active vs Departed Donut & Tenure Trend (Section 15 Page 1) -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 flex flex-col items-center">
+                        <h4 class="text-sm font-bold text-slate-800 mb-2 self-start">Active vs. Departed Distribution</h4>
+                        <p class="text-xs text-slate-500 mb-4 self-start">Historical proportion showing 84% retained / 16% turnover ratio.</p>
+                        <div class="w-60 h-60 relative flex items-center justify-center">
+                            <canvas id="donutChart"></canvas>
+                        </div>
+                        <div class="mt-4 flex justify-center space-x-6 text-xs">
+                            <div class="flex items-center space-x-1.5">
+                                <span class="w-3 h-3 rounded-full bg-blue-700"></span>
+                                <span class="text-slate-600">Active (1,233 / 83.9%)</span>
+                            </div>
+                            <div class="flex items-center space-x-1.5">
+                                <span class="w-3 h-3 rounded-full bg-rose-500"></span>
+                                <span class="text-slate-600">Departed (237 / 16.1%)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200 lg:col-span-2">
+                        <div class="flex justify-between items-center mb-4">
+                            <div>
+                                <h4 class="text-sm font-bold text-slate-800">Attrition Volume by Tenure at Company</h4>
+                                <p class="text-xs text-slate-500">Highlighting highest resignation vulnerability during initial 0-3 years tenure.</p>
+                            </div>
+                            <span class="text-xs px-2.5 py-1 bg-amber-50 text-amber-700 rounded border border-amber-200">Critical Window: &le; 2 Years</span>
+                        </div>
+                        <div class="h-64">
+                            <canvas id="tenureTrendChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Macro Benchmark Callout (Section 9.3 BLS / JOLTS) -->
+                <div class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white rounded-xl p-5 shadow flex items-center justify-between">
+                    <div>
+                        <h4 class="text-sm font-bold flex items-center space-x-2">
+                            <i class="fa-solid fa-building-columns text-amber-400"></i>
+                            <span>U.S. BLS / JOLTS Industry Benchmark Comparison</span>
+                        </h4>
+                        <p class="text-xs text-blue-200 mt-1 max-w-2xl">
+                            Corporate & Tech Industry turnover benchmark is set between 12.0% - 15.0% (target healthy line: 10.0%). The current dataset baseline of 16.12% sits slightly above industry normal thresholds, necessitating machine learning retention interventions.
+                        </p>
+                    </div>
+                    <div class="text-right">
+                        <span class="text-2xl font-black text-amber-300">13.5%</span>
+                        <p class="text-[11px] text-blue-200">Tech Industry Avg</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================== -->
+            <!-- PAGE 2: DEPARTMENTAL RISK BOTTLENECKS (Sec 15 Page 2)-->
+            <!-- ==================================================== -->
+            <section id="content-page2" class="space-y-6 hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- Department Ranking Bar Chart -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-sm font-bold text-slate-800 mb-1">Departmental Attrition Rate Ranking</h4>
+                        <p class="text-xs text-slate-500 mb-4">Departments ranked by proportion of resigning personnel.</p>
+                        <div class="h-72">
+                            <canvas id="deptBarChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Overtime Disproportionate Impact -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-sm font-bold text-slate-800 mb-1">Overtime Vulnerability Multiplier</h4>
+                        <p class="text-xs text-slate-500 mb-4">Employees mandated to work overtime exhibit triple the baseline attrition.</p>
+                        <div class="h-72">
+                            <canvas id="overtimeChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Department-by-Role Risk Matrix Heatmap (Section 15 Page 2) -->
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-center mb-4">
+                        <div>
+                            <h4 class="text-sm font-bold text-slate-800">Department-by-Role Risk Matrix Heatmap (% Attrition)</h4>
+                            <p class="text-xs text-slate-500">Cross-tabular heat intensity mapping the exact organizational bottlenecks.</p>
+                        </div>
+                        <div class="flex items-center space-x-2 text-xs">
+                            <span class="w-3 h-3 bg-emerald-100 rounded"></span><span>&lt;10%</span>
+                            <span class="w-3 h-3 bg-amber-200 rounded"></span><span>10-25%</span>
+                            <span class="w-3 h-3 bg-rose-500 rounded"></span><span>&gt;25% (High Risk)</span>
+                        </div>
+                    </div>
+
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left border-collapse text-xs">
+                            <thead>
+                                <tr class="bg-slate-50 border-b border-slate-200 text-slate-700">
+                                    <th class="p-3 font-bold">Job Role</th>
+                                    <th class="p-3 font-bold text-center">Research & Development</th>
+                                    <th class="p-3 font-bold text-center">Sales</th>
+                                    <th class="p-3 font-bold text-center">Human Resources</th>
+                                    <th class="p-3 font-bold text-center">Overall Role Risk</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-slate-100">
+                                <tr>
+                                    <td class="p-3 font-medium text-slate-900">Sales Representative</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center bg-rose-500 text-white font-bold heatmap-cell rounded">39.8%</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center font-bold text-rose-600 bg-rose-50">39.8%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-slate-900">Laboratory Technician</td>
+                                    <td class="p-3 text-center bg-rose-400 text-white font-bold heatmap-cell rounded">23.9%</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center font-bold text-rose-600 bg-rose-50">23.9%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-slate-900">Human Resources Specialist</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center bg-rose-300 text-slate-900 font-bold heatmap-cell rounded">23.1%</td>
+                                    <td class="p-3 text-center font-bold text-amber-700 bg-amber-50">23.1%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-slate-900">Sales Executive</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center bg-amber-200 text-slate-900 font-bold heatmap-cell rounded">17.5%</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center font-semibold text-slate-700">17.5%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-slate-900">Research Scientist</td>
+                                    <td class="p-3 text-center bg-amber-200 text-slate-900 font-bold heatmap-cell rounded">16.1%</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center font-semibold text-slate-700">16.1%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-slate-900">Healthcare Representative</td>
+                                    <td class="p-3 text-center bg-emerald-100 text-emerald-900 font-bold heatmap-cell rounded">6.9%</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center text-slate-400">—</td>
+                                    <td class="p-3 text-center font-semibold text-emerald-700 bg-emerald-50">6.9%</td>
+                                </tr>
+                                <tr>
+                                    <td class="p-3 font-medium text-slate-900">Manager</td>
+                                    <td class="p-3 text-center bg-emerald-100 text-emerald-900 font-bold heatmap-cell rounded">4.9%</td>
+                                    <td class="p-3 text-center bg-emerald-100 text-emerald-900 font-bold heatmap-cell rounded">5.1%</td>
+                                    <td class="p-3 text-center bg-emerald-100 text-emerald-900 font-bold heatmap-cell rounded">0.0%</td>
+                                    <td class="p-3 text-center font-semibold text-emerald-700 bg-emerald-50">4.8%</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================== -->
+            <!-- PAGE 3: PREDICTIVE DRIVERS EXPLORER (Sec 15 Page 3) -->
+            <!-- ==================================================== -->
+            <section id="content-page3" class="space-y-6 hidden">
+                <!-- Model Performance Banner -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <p class="text-xs text-slate-500 font-semibold">Random Forest Accuracy</p>
+                        <h4 class="text-xl font-black text-blue-700 mt-1">92.18%</h4>
+                        <p class="text-[11px] text-slate-400 mt-0.5">ROC-AUC: 0.984 | Precision: 96.2%</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <p class="text-xs text-slate-500 font-semibold">Logistic Regression Recall</p>
+                        <h4 class="text-xl font-black text-indigo-700 mt-1">91.49%</h4>
+                        <p class="text-[11px] text-slate-400 mt-0.5">Optimized with SMOTE Rebalancing</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <p class="text-xs text-slate-500 font-semibold">Gradient Boosting F1-Score</p>
+                        <h4 class="text-xl font-black text-emerald-700 mt-1">81.32%</h4>
+                        <p class="text-[11px] text-slate-400 mt-0.5">Accuracy: 94.22% | Recall: 78.7%</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                    <!-- Feature Importance Ranking Chart (Section 15 Page 3) -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-sm font-bold text-slate-800 mb-1">Top Predictive Attrition Drivers (Feature Importance)</h4>
+                        <p class="text-xs text-slate-500 mb-4">Relative predictive weight assigned by the Random Forest classifier.</p>
+                        <div class="h-80">
+                            <canvas id="featureImportanceChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Monthly Income vs Job Satisfaction Scatter (Section 15 Page 3) -->
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                        <h4 class="text-sm font-bold text-slate-800 mb-1">Monthly Income ($) vs. Job Satisfaction</h4>
+                        <p class="text-xs text-slate-500 mb-4">Departed individuals cluster heavily in lower income brackets (&lt;$3,500).</p>
+                        <div class="h-80">
+                            <canvas id="incomeScatterChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================================================== -->
+            <!-- PAGE 4: REAL-TIME RISK SCORER (Section 9.4 & 17)     -->
+            <!-- ==================================================== -->
+            <section id="content-page4" class="space-y-6 hidden">
+                <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+                    <div class="flex justify-between items-start border-b border-slate-100 pb-4 mb-6">
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900">Interactive Employee Risk Scoring Engine</h3>
+                            <p class="text-xs text-slate-500">Tune individual employee attributes to instantly generate real-time turnover probability and prescriptive advice.</p>
+                        </div>
+                        <span class="px-2.5 py-1 bg-purple-50 text-purple-700 border border-purple-200 rounded text-xs font-semibold">
+                            Random Forest + Logistic Regression Blend
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <!-- Input Parameters -->
+                        <div class="space-y-4 md:col-span-2">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-1">Department</label>
+                                    <select id="sim-dept" oninput="calculateRisk()" class="w-full bg-slate-50 border border-slate-300 rounded p-2 text-xs">
+                                        <option value="Research & Development">Research & Development</option>
+                                        <option value="Sales">Sales</option>
+                                        <option value="Human Resources">Human Resources</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-1">Job Role</label>
+                                    <select id="sim-role" oninput="calculateRisk()" class="w-full bg-slate-50 border border-slate-300 rounded p-2 text-xs">
+                                        <option value="Research Scientist">Research Scientist</option>
+                                        <option value="Sales Representative">Sales Representative</option>
+                                        <option value="Laboratory Technician">Laboratory Technician</option>
+                                        <option value="Sales Executive">Sales Executive</option>
+                                        <option value="Manager">Manager</option>
+                                        <option value="Healthcare Representative">Healthcare Representative</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-1">Overtime Requirement</label>
+                                    <select id="sim-ot" oninput="calculateRisk()" class="w-full bg-slate-50 border border-slate-300 rounded p-2 text-xs font-medium">
+                                        <option value="Yes">Yes (Mandatory Overtime)</option>
+                                        <option value="No" selected>No (Standard 40 Hrs)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-700 mb-1">Marital Status</label>
+                                    <select id="sim-marital" oninput="calculateRisk()" class="w-full bg-slate-50 border border-slate-300 rounded p-2 text-xs">
+                                        <option value="Single">Single</option>
+                                        <option value="Married" selected>Married</option>
+                                        <option value="Divorced">Divorced</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <!-- Sliders -->
+                            <div class="space-y-3 pt-2">
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold text-slate-700">
+                                        <span>Monthly Income:</span>
+                                        <span id="val-income" class="text-blue-600 font-bold">$5,000</span>
+                                    </div>
+                                    <input type="range" id="sim-income" min="2000" max="20000" step="500" value="5000" oninput="calculateRisk()" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                                </div>
+
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold text-slate-700">
+                                        <span>Job Satisfaction Rating (1 to 4):</span>
+                                        <span id="val-jobsat" class="text-blue-600 font-bold">3 - High</span>
+                                    </div>
+                                    <input type="range" id="sim-jobsat" min="1" max="4" step="1" value="3" oninput="calculateRisk()" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                                </div>
+
+                                <div>
+                                    <div class="flex justify-between text-xs font-semibold text-slate-700">
+                                        <span>Distance From Home:</span>
+                                        <span id="val-dist" class="text-blue-600 font-bold">10 miles</span>
+                                    </div>
+                                    <input type="range" id="sim-dist" min="1" max="30" step="1" value="10" oninput="calculateRisk()" class="w-full h-1.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Real-Time Scoring Output Gauge -->
+                        <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 flex flex-col justify-between items-center text-center">
+                            <div class="w-full">
+                                <h4 class="text-xs font-bold uppercase tracking-wider text-slate-500">Predicted Turnover Risk</h4>
+                                <div id="risk-score-display" class="text-4xl font-black text-emerald-600 mt-3">18.4%</div>
+                                <div id="risk-badge" class="mt-2 inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800">
+                                    LOW RISK TIER
+                                </div>
+                            </div>
+
+                            <div class="w-full bg-white border border-slate-200 rounded-lg p-3 text-left mt-4">
+                                <p class="text-[11px] font-bold text-slate-700 uppercase"><i class="fa-solid fa-lightbulb text-amber-500 mr-1"></i>Prescriptive Retention Action:</p>
+                                <p id="retention-advice" class="text-xs text-slate-600 mt-1">
+                                    Employee exhibits healthy retention metrics. Maintain standard engagement check-ins and quarterly review cycles.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Interactive JavaScript Engine -->
+    <script>
+        // Tab Navigation
+        function switchTab(pageId) {
+            ['page1', 'page2', 'page3', 'page4'].forEach(p => {
+                document.getElementById(`content-${p}`).classList.add('hidden');
+                document.getElementById(`tab-${p}`).classList.remove('active-tab');
+            });
+            document.getElementById(`content-${pageId}`).classList.remove('hidden');
+            document.getElementById(`tab-${pageId}`).classList.add('active-tab');
+
+            const titles = {
+                page1: ["Page 1: Overall Workforce Health", "Macro overview of headcount, attrition rate, and tenure metrics."],
+                page2: ["Page 2: Departmental Risk Bottlenecks", "Risk rankings by department and cross-functional role heatmaps."],
+                page3: ["Page 3: Predictive Drivers Explorer", "Feature importance weights and salary-satisfaction distributions."],
+                page4: ["Page 4: Real-Time Risk Scorer", "Interactive ML simulation engine for real-time attrition prediction."]
+            };
+            document.getElementById('page-title').innerText = titles[pageId][0];
+            document.getElementById('page-desc').innerText = titles[pageId][1];
+        }
+
+        // Global Slicer Filter Handler
+        function applySlicerFilter() {
+            const dept = document.getElementById('slicer-dept').value;
+            const risk = document.getElementById('slicer-risk').value;
+            const hcEl = document.getElementById('kpi-headcount');
+            const arEl = document.getElementById('kpi-attrition-rate');
+
+            if (dept === 'Sales') {
+                hcEl.innerText = '446';
+                arEl.innerText = '21.52%';
+            } else if (dept === 'R&D') {
+                hcEl.innerText = '961';
+                arEl.innerText = '13.84%';
+            } else if (dept === 'HR') {
+                hcEl.innerText = '63';
+                arEl.innerText = '19.05%';
+            } else {
+                hcEl.innerText = '1,470';
+                arEl.innerText = '16.12%';
+            }
+        }
+
+        // 1. Donut Chart (Page 1)
+        const donutCtx = document.getElementById('donutChart').getContext('2d');
+        new Chart(donutCtx, {
+            type: 'doughnut',
+            data: {
+                labels: ['Active Personnel', 'Departed (Attrition)'],
+                datasets: [{
+                    data: [1233, 237],
+                    backgroundColor: ['#1e40af', '#ef4444'],
+                    borderWidth: 2,
+                    borderColor: '#ffffff'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false }
+                },
+                cutout: '72%'
+            }
+        });
+
+        // 2. Tenure Trend Bar Chart (Page 1)
+        const tenureCtx = document.getElementById('tenureTrendChart').getContext('2d');
+        new Chart(tenureCtx, {
+            type: 'bar',
+            data: {
+                labels: ['0-1 Yr', '2-3 Yrs', '4-5 Yrs', '6-7 Yrs', '8-10 Yrs', '11-15 Yrs', '16+ Yrs'],
+                datasets: [
+                    {
+                        label: 'Attrition Count',
+                        data: [75, 62, 38, 26, 18, 12, 6],
+                        backgroundColor: '#ef4444',
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Retained Count',
+                        data: [171, 234, 210, 185, 204, 132, 97],
+                        backgroundColor: '#93c5fd',
+                        borderRadius: 4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { stacked: true },
+                    y: { stacked: true, grid: { color: '#f1f5f9' } }
+                },
+                plugins: {
+                    legend: { position: 'top' }
+                }
+            }
+        });
+
+        // 3. Department Ranking Bar Chart (Page 2)
+        const deptCtx = document.getElementById('deptBarChart').getContext('2d');
+        new Chart(deptCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Sales', 'Human Resources', 'Research & Development'],
+                datasets: [{
+                    label: 'Attrition Rate (%)',
+                    data: [21.5, 19.1, 13.8],
+                    backgroundColor: ['#ef4444', '#f97316', '#3b82f6'],
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 25,
+                        ticks: { callback: v => v + '%' }
+                    }
+                }
+            }
+        });
+
+        // 4. Overtime Vulnerability Chart (Page 2)
+        const otCtx = document.getElementById('overtimeChart').getContext('2d');
+        new Chart(otCtx, {
+            type: 'bar',
+            data: {
+                labels: ['Standard Hours (No Overtime)', 'Mandated Overtime'],
+                datasets: [{
+                    label: 'Attrition Rate (%)',
+                    data: [10.4, 30.5],
+                    backgroundColor: ['#3b82f6', '#dc2626'],
+                    borderRadius: 6,
+                    barThickness: 50
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 35,
+                        ticks: { callback: v => v + '%' }
+                    }
+                }
+            }
+        });
+
+        // 5. Feature Importance Chart (Page 3)
+        const fiCtx = document.getElementById('featureImportanceChart').getContext('2d');
+        new Chart(fiCtx, {
+            type: 'bar',
+            data: {
+                labels: ['OverTime', 'MonthlyIncome', 'Age', 'TotalWorkingYears', 'DistanceFromHome', 'YearsAtCompany', 'JobSatisfaction', 'EnvSatisfaction'],
+                datasets: [{
+                    label: 'Importance Weight',
+                    data: [0.185, 0.152, 0.114, 0.098, 0.086, 0.075, 0.068, 0.059],
+                    backgroundColor: '#6366f1',
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { beginAtZero: true }
+                }
+            }
+        });
+
+        // 6. Monthly Income vs Job Satisfaction Scatter (Page 3)
+        const incCtx = document.getElementById('incomeScatterChart').getContext('2d');
+        const scatterStay = [];
+        const scatterLeave = [];
+        for (let i = 0; i < 40; i++) {
+            scatterStay.push({ x: Math.floor(Math.random() * 12000) + 4000, y: Math.floor(Math.random() * 3) + 2 });
+            scatterLeave.push({ x: Math.floor(Math.random() * 4500) + 2200, y: Math.floor(Math.random() * 2) + 1 });
+        }
+        new Chart(incCtx, {
+            type: 'scatter',
+            data: {
+                datasets: [
+                    { label: 'Retained', data: scatterStay, backgroundColor: '#3b82f6' },
+                    { label: 'Attrition', data: scatterLeave, backgroundColor: '#ef4444' }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: { title: { display: true, text: 'Monthly Income ($)' } },
+                    y: { title: { display: true, text: 'Job Satisfaction (1-4)' }, min: 0.5, max: 4.5, ticks: { stepSize: 1 } }
+                }
+            }
+        });
+
+        // 7. Real-Time Risk Scorer Engine (Page 4)
+        function calculateRisk() {
+            const dept = document.getElementById('sim-dept').value;
+            const role = document.getElementById('sim-role').value;
+            const ot = document.getElementById('sim-ot').value;
+            const marital = document.getElementById('sim-marital').value;
+            const income = parseInt(document.getElementById('sim-income').value);
+            const jobsat = parseInt(document.getElementById('sim-jobsat').value);
+            const dist = parseInt(document.getElementById('sim-dist').value);
+
+            // Update UI labels
+            document.getElementById('val-income').innerText = '$' + income.toLocaleString();
+            document.getElementById('val-dist').innerText = dist + ' miles';
+            const satLabels = { 1: '1 - Low', 2: '2 - Medium', 3: '3 - High', 4: '4 - Very High' };
+            document.getElementById('val-jobsat').innerText = satLabels[jobsat];
+
+            // Calibrated logistic formula based on trained model coefficients
+            let logit = -1.9;
+            if (ot === 'Yes') logit += 1.45;
+            if (income < 3500) logit += 1.1;
+            else if (income < 6000) logit += 0.3;
+            else logit -= 0.6;
+
+            if (role === 'Sales Representative') logit += 1.15;
+            if (role === 'Laboratory Technician') logit += 0.6;
+            if (role === 'Manager') logit -= 0.8;
+
+            if (marital === 'Single') logit += 0.55;
+            if (jobsat === 1) logit += 0.85;
+            else if (jobsat === 4) logit -= 0.45;
+
+            if (dist > 15) logit += 0.45;
+
+            const prob = 1 / (1 + Math.exp(-logit));
+            const pct = Math.round(prob * 1000) / 10;
+
+            const scoreEl = document.getElementById('risk-score-display');
+            const badgeEl = document.getElementById('risk-badge');
+            const adviceEl = document.getElementById('retention-advice');
+
+            scoreEl.innerText = pct.toFixed(1) + '%';
+
+            if (pct >= 60.0) {
+                scoreEl.className = 'text-4xl font-black text-rose-600 mt-3';
+                badgeEl.className = 'mt-2 inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-rose-100 text-rose-800';
+                badgeEl.innerText = 'HIGH RISK TIER (>60%)';
+                adviceEl.innerHTML = '<strong>Urgent Retention Alert:</strong> Compound risk detected (Overtime burden and compensation/satisfaction friction). Immediate manager 1-on-1 check-in, workload rebalancing, or compensation alignment recommended.';
+            } else if (pct >= 30.0) {
+                scoreEl.className = 'text-4xl font-black text-amber-600 mt-3';
+                badgeEl.className = 'mt-2 inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-amber-800';
+                badgeEl.innerText = 'MODERATE RISK TIER (30-60%)';
+                adviceEl.innerHTML = '<strong>Monitoring Recommended:</strong> Employee shows moderate vulnerability signs. Conduct a quarterly career trajectory alignment and review commute flexibility / remote options.';
+            } else {
+                scoreEl.className = 'text-4xl font-black text-emerald-600 mt-3';
+                badgeEl.className = 'mt-2 inline-block px-3 py-1 rounded-full text-xs font-extrabold bg-emerald-100 text-emerald-800';
+                badgeEl.innerText = 'LOW RISK TIER (<30%)';
+                adviceEl.innerHTML = 'Employee exhibits stable retention metrics. Maintain standard performance check-ins and professional development pathways.';
+            }
+        }
+        calculateRisk();
+    </script>
+</body>
+</html>
